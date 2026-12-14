@@ -67,6 +67,8 @@
     </li>
     <li class="toctree-l2"><a class="reference internal" href="#converting-old-files">Converting old files</a>
     </li>
+    <li class="toctree-l2"><a class="reference internal" href="#patterns-from-mesh-uvs">Patterns from Mesh UVs</a>
+    </li>
     <li class="toctree-l2"><a class="reference internal" href="#output">Output</a>
     </li>
     <li class="toctree-l2"><a class="reference internal" href="#initialize-simulation">Initialize Simulation</a>
@@ -262,6 +264,50 @@
 <h4 id="converting-old-files">Converting old files<a class="headerlink" href="#converting-old-files" title="Permanent link">#</a></h4>
 <p>A warning icon in the Garments list means the file has pattern or mesh data of an older version. Click it to upgrade.</p>
 <p>Garment Tool now uses Blender's new <code>Curves</code> objects. Patterns made with older versions are old Bezier curves and cannot be edited any more. When a garment has old patterns, the Garments panel shows a <code>Convert to new Curves</code> button: it converts the patterns, the sewings, the pins and the pockets (pockets become inner lines). The old curves are kept, hidden, in the collection <code>GT_Legacy_Curves</code>. Garments from the <a href="garments_library.html">Library</a> are converted when you append them.</p>
+<h4 id="patterns-from-mesh-uvs">Patterns from Mesh UVs<a class="headerlink" href="#patterns-from-mesh-uvs" title="Permanent link">#</a></h4>
+<p><code>Patterns from Mesh UVs</code> makes sewing patterns from a mesh that has a UV map. It is in the arrow menu next to the garments list. The mesh must be the active object, in Object mode.</p>
+<ul>
+<li>Every UV island becomes one pattern. The pattern has the real size of that part of the mesh and is placed on the mesh, where the island lies.</li>
+<li>The patterns are sewn to each other along the UV seams. One sewing always joins one whole segment to one whole segment.</li>
+<li>A sharp turn of the border becomes a corner point. Round borders become bezier segments.</li>
+<li>The patterns are added to a new garment. The Pattern Modeling tool and the sewings overlay are switched on, so you see the result at once.</li>
+</ul>
+<p>The options are in the redo panel (bottom left of the 3D view, or <code>F9</code>):</p>
+<table>
+<thead>
+<tr>
+<th>Option</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>Corner Angle</code></td>
+<td>A border that turns by more than this angle gets a corner point.</td>
+</tr>
+<tr>
+<td><code>Simplify</code></td>
+<td>How far the pattern outline may move away from the UV border. A larger value joins more border edges into one segment, so the pattern has fewer points.</td>
+</tr>
+<tr>
+<td><code>Offset</code></td>
+<td>Distance of the patterns from the mesh surface.</td>
+</tr>
+<tr>
+<td><code>Sew at UV Seams</code></td>
+<td>Off = patterns without sewings.</td>
+</tr>
+<tr>
+<td><code>New Garment</code></td>
+<td>Off = only the pattern objects are made.</td>
+</tr>
+</tbody>
+</table>
+<p><img alt="Patterns from Mesh UVs" src="img/gp_patterns_from_uv.jpg" />
+<em>Suzanne (one subdivision level) turned into patterns: the face island in front, sewn along the UV seams (one color per sewing)</em></p>
+<blockquote>
+<p><strong>Note</strong> - The patterns are flat pieces around the mesh. A UV map with little stretching gives the best patterns: the UV shape is the pattern shape.</p>
+</blockquote>
 <h4 id="output">Output<a class="headerlink" href="#output" title="Permanent link">#</a></h4>
 <p>Points to generated mesh (added in version 2.0.5 to help with proper exporting of presets to <a href="garments_library.html">Library</a>, usually there is no need to change it)</p>
 <h4 id="initialize-simulation">Initialize Simulation<a class="headerlink" href="#initialize-simulation" title="Permanent link">#</a></h4>
