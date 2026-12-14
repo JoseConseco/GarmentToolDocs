@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <link rel="shortcut icon" href="img/favicon.ico" />
+    <title>Main Panel - Garment Tool Documentation</title>
+    <link rel="stylesheet" href="css/theme.css" />
+    <link rel="stylesheet" href="css/theme_extra.css" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" />
+        <link href="extra.css" rel="stylesheet" />
+    
+      <script>
+        // Current page data
+        var mkdocs_page_name = "Main Panel";
+        var mkdocs_page_input_path = "garment_panel.md";
+        var mkdocs_page_url = null;
+      </script>
+    
+    <!--[if lt IE 9]>
+      <script src="js/html5shiv.min.js"></script>
+    <![endif]-->
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+      <script>hljs.highlightAll();</script> 
+</head>
+
+<body class="wy-body-for-nav" role="document">
+
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side stickynav">
+    <div class="wy-side-scroll">
+      <div class="wy-side-nav-search">
+          <a href="index.html" class="icon icon-home"> Garment Tool Documentation
+        </a><div role="search">
+  <form id ="rtd-search-form" class="wy-form" action="./search.html" method="get">
+      <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" title="Type search term here" />
+  </form>
+</div>
+      </div>
+
+      <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="index.html">Home</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="quick_guide.html">Quick Start</a>
+                </li>
+              </ul>
+              <ul class="current">
+                <li class="toctree-l1 current"><a class="reference internal current" href="#">Main Panel</a>
+    <ul class="current">
+    <li class="toctree-l2"><a class="reference internal" href="#edit-sewings">Edit Sewings</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#project-pocket">Project Pocket</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#sewings-overlay">Sewings Overlay</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#pins">Pins</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#check-garment">Check Garment</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#generate-mesh">Generate Mesh</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#update-mesh">Update Mesh</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#converting-old-files">Converting old files</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#output">Output</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#initialize-simulation">Initialize Simulation</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#cold-start-setup">Cold Start Setup</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#bake">Bake</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#save-to-shape-keys">Save to Shape keys</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#run-simulation">Run Simulation</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#resume-simulation">Resume Simulation</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#sewing-patterns">Sewing Patterns</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#vertex-groups">Vertex Groups</a>
+    </li>
+    </ul>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="pattern_modeling.html">Pattern Modeling</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="pattern_tools.html">Pattern Tools</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="pattern_placement.html">Pattern Placement</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="measurements.html">Measurements</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="material_physics.html">Cloth Material Physics</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="solvers.html">Cloth Solvers</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="garments_library.html">Library</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="finalize_stitches.html">Surface Finish</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="bind_project.html">Bind Project Tool</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="faq.html">FAQ</a>
+                </li>
+              </ul>
+      </div>
+    </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap">
+      <nav class="wy-nav-top" role="navigation" aria-label="Mobile navigation menu">
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="index.html">Garment Tool Documentation</a>
+        
+      </nav>
+      <div class="wy-nav-content">
+        <div class="rst-content"><div role="navigation" aria-label="breadcrumbs navigation">
+  <ul class="wy-breadcrumbs">
+    <li><a href="index.html" class="icon icon-home" aria-label="Docs"></a></li>
+      <li class="breadcrumb-item active">Main Panel</li>
+    <li class="wy-breadcrumbs-aside">
+    </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+            <div class="section" itemprop="articleBody">
+              
+                <h3 id="garment-panel">Garment Panel<a class="headerlink" href="#garment-panel" title="Permanent link">#</a></h3>
+<video style="width:100%;max-width:242px;display:block;margin:auto" controls loop muted autoplay src="./video/main_panel.mp4" type="video/mp4"></video>
+<p><em>The panels of the <code>Garment</code> tab (sidebar <code>N</code>)</em></p>
+<p>The buttons of the Garments panel are in the order you use them in a new project:</p>
+<ul>
+<li>sew the patterns (<code>Edit Sewings</code>), add pins</li>
+<li>check the garment and generate the mesh at the resolution you want, as triangles or quads</li>
+<li>simulate the mesh with one of the <a href="solvers.html">cloth solvers</a></li>
+</ul>
+<h4 id="edit-sewings">Edit Sewings<a class="headerlink" href="#edit-sewings" title="Permanent link">#</a></h4>
+<p>Connects segments of the patterns. <code>Generate Mesh</code> makes a stitch edge for every pair of sewn points. The <a href="quick_guide.html#1-sew-the-patterns">Quick Start</a> has a video.</p>
+<ol>
+<li>Click the first segment, then the second one. The direction is chosen for you; <code>F</code> flips it before the second click.</li>
+<li>Drag along a segment (instead of a click) to sew only a part of it.</li>
+<li><code>Enter</code> keeps the changes, <code>Esc</code> cancels all of them.</li>
+</ol>
+<table>
+<thead>
+<tr>
+<th>Key</th>
+<th>Action</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>LMB</code></td>
+<td>Pick a segment. <code>Shift</code>: take the whole segment, also when part of it is already sewn (a plain click on a sewn part is not picked).</td>
+</tr>
+<tr>
+<td><code>LMB</code> drag</td>
+<td>Free sewing: sew only the part you drag over. Works on a sewn part too, <code>Shift</code> not needed, to stack a second sewing.</td>
+</tr>
+<tr>
+<td><code>Tab</code></td>
+<td>Edit the sewing under the mouse: <code>G</code> over an end slides the end, <code>G</code> over a side moves that side to another segment, <code>F</code> flips, <code>E</code> extends it with the next segment.</td>
+</tr>
+<tr>
+<td><code>Del</code> / <code>X</code></td>
+<td>Remove the sewing under the mouse.</td>
+</tr>
+<tr>
+<td><code>Ctrl</code> + mouse wheel</td>
+<td>Choose between sewings that lie on top of each other (the plain wheel zooms).</td>
+</tr>
+<tr>
+<td><code>Shift</code> + <code>M</code></td>
+<td>Mirror on / off.</td>
+</tr>
+<tr>
+<td><code>M</code></td>
+<td>Lengths of the sewing under the mouse: both sides, their difference and ratios, each with a copy button. <code>Esc</code> closes the list.</td>
+</tr>
+<tr>
+<td><code>Ctrl</code> + <code>Z</code></td>
+<td>Undo the last change (<code>Ctrl</code> + <code>Shift</code> + <code>Z</code>: redo), also inside the <code>Tab</code> edit.</td>
+</tr>
+<tr>
+<td><code>Ctrl</code> + <code>C</code></td>
+<td>Copy the length (along the curve) of the sewing side under the mouse.</td>
+</tr>
+<tr>
+<td><code>Ctrl</code> + <code>V</code></td>
+<td>Paste (or type) a length: the drag, or the end you are sliding, is set to that length. <code>Ctrl</code> + <code>Alt</code> + <code>V</code> also shrinks / grows the next sewing to make room.</td>
+</tr>
+</tbody>
+</table>
+<p><code>Mirror</code> (the same switch as <code>Mirror</code> of the <a href="pattern_modeling.html">Pattern Modeling</a> tool) is on by default: a sewing that you add, edit or remove is also added, edited or removed on the other side of the garment. The garment must be symmetric, left to right.</p>
+<p>One segment can be sewn to several segments, and several sewings can lie on the same segment.</p>
+<h4 id="project-pocket">Project Pocket<a class="headerlink" href="#project-pocket" title="Permanent link">#</a></h4>
+<p>Puts a pocket (or a patch) on another pattern: the outline of the pocket is projected onto that pattern as inner lines, and each pocket segment is sewn to its projection.</p>
+<ol>
+<li>Place the pocket pattern over the pattern it belongs on.</li>
+<li>Select the pattern to project onto first, then the pocket (so the pocket is active), and press <code>Project Pocket</code>. Or select only the pocket: the pattern under the mouse is outlined with a preview of the projected lines, <code>LMB</code> projects onto it.</li>
+<li>With segments of the pocket selected (Pattern Modeling tool), only those are projected: for example three sides, so the top stays open.</li>
+</ol>
+<p>With <code>Mirror</code> on (<code>M</code> in the preview), the pocket of the other side is projected onto the other side too: the <code>.L</code> / <code>.R</code> partner by name, or the linked duplicate. Linked duplicates stay linked.</p>
+<h4 id="sewings-overlay">Sewings Overlay<a class="headerlink" href="#sewings-overlay" title="Permanent link">#</a></h4>
+<p>Shows the sewings of the garment while you edit the patterns: colored lines on the sewn segments, the stitch lines between them, and the segment lengths. A sewing whose two sides differ in length is tinted red. The colors can be changed in <a href="pattern_modeling.html#overlay-settings">Overlay Settings</a>.</p>
+<p>The switch is in the header of the Pattern Modeling tool (<code>Overlays</code>) and in the <code>Overlay Settings</code> panel.</p>
+<h4 id="pins">Pins<a class="headerlink" href="#pins" title="Permanent link">#</a></h4>
+<p>A pin sews one point of a pattern to one point of another pattern (a button, a strap). Pins are now points of the pattern: see <a href="pattern_tools.html#pins">Pins</a>.</p>
+<p><code>Edit Pins</code> draws pins: click a place inside a pattern, then the place it is pinned to. See <a href="pattern_tools.html#pins">Pins</a>. A garment from an older version may have pins of the old kind: an <code>Old (n)</code> button next to it opens their editor, and <code>Convert Old Pins</code> turns the ones between two patterns into pin points.</p>
+<blockquote>
+<p><strong>Note</strong> - <code>Edit Pockets</code> is gone. Use <a href="#project-pocket">Project Pocket</a>: it projects a pattern onto another one as inner lines and sews them. Old files are converted.</p>
+</blockquote>
+<h4 id="check-garment">Check Garment<a class="headerlink" href="#check-garment" title="Permanent link">#</a></h4>
+<p>The magnifier button next to <code>Generate Mesh</code>. It lists problems of the garment and changes nothing: patterns that are not sewn, sewings with one side, sewings whose sides differ much in length, notches that do not match, doubled curves, pieces that are not sewn to the rest of the garment. Each line has a button that selects the pattern.</p>
+<h4 id="generate-mesh">Generate Mesh<a class="headerlink" href="#generate-mesh" title="Permanent link">#</a></h4>
+<p>Converts the sewing patterns to a 3D mesh that the cloth solvers can simulate. Vertex groups and UVs for each sewing pattern are created.</p>
+<ul>
+<li>If you enabled the Bend or Lattice modifier in the <a href="#sewing-patterns">Sewing Patterns</a> list, they are attached to the output mesh at this step.</li>
+<li>The mesh is placed in the 'Generated_' + garment name collection and named after the garment.</li>
+<li><code>Resolution</code> sets the density of the mesh. <code>Triangles</code> / <code>Quads</code> sets the topology.</li>
+</ul>
+<p><img alt="Main Panel" src="img/tris_vs_quad.gif" /></p>
+<h4 id="update-mesh">Update Mesh<a class="headerlink" href="#update-mesh" title="Permanent link">#</a></h4>
+<p>Use it when you change a pattern or the resolution after the cloth is simulated. It makes the mesh again, but <strong>keeps the shape of the garment</strong>: the simulated pose and all shape keys are moved to the new mesh. Then you can go on with <code>Live Simulation</code> or <code>Resume Simulation</code> from the old shape, instead of starting again from the flat patterns.</p>
+<ol>
+<li>Simulate the garment and keep the pose (<code>Enter</code> in <code>Live Simulation</code>, or <code>Save to shape key</code>). A shape that is not a shape key yet is stored as the key <code>GT Sim</code>.</li>
+<li>Change the patterns, or the resolution.</li>
+<li>Press <code>Update Mesh</code>.</li>
+</ol>
+<p>The new mesh can have any resolution, and be triangles or quads. A new part of the cloth (for example a longer hem) continues the old surface and falls into place when you start the simulation. A new pattern starts flat.</p>
+<video style="width:100%;max-width:1000px;display:block;margin:auto" controls loop muted src="./video/update_mesh.mp4" type="video/mp4"></video>
+<p><em>The short shirt was simulated first. In the patterns the hem is made longer (<code>G</code>) and wider (<code>S</code>), <code>Update Mesh</code> keeps the shape, and <code>Live Simulation</code> lets the longer cloth fall on the body. At the end the hem is pulled with <code>LMB</code></em></p>
+<blockquote>
+<p><strong>Note</strong> - <code>Generate Mesh</code> is the fresh start: it forgets the old shape.</p>
+</blockquote>
+<h4 id="converting-old-files">Converting old files<a class="headerlink" href="#converting-old-files" title="Permanent link">#</a></h4>
+<p>A warning icon in the Garments list means the file has pattern or mesh data of an older version. Click it to upgrade.</p>
+<p>Garment Tool now uses Blender's new <code>Curves</code> objects. Patterns made with older versions are old Bezier curves and cannot be edited any more. When a garment has old patterns, the Garments panel shows a <code>Convert to new Curves</code> button: it converts the patterns, the sewings, the pins and the pockets (pockets become inner lines). The old curves are kept, hidden, in the collection <code>GT_Legacy_Curves</code>. Garments from the <a href="garments_library.html">Library</a> are converted when you append them.</p>
+<h4 id="output">Output<a class="headerlink" href="#output" title="Permanent link">#</a></h4>
+<p>Points to generated mesh (added in version 2.0.5 to help with proper exporting of presets to <a href="garments_library.html">Library</a>, usually there is no need to change it)</p>
+<h4 id="initialize-simulation">Initialize Simulation<a class="headerlink" href="#initialize-simulation" title="Permanent link">#</a></h4>
+<p>Puts the garment back to its fresh state, as it was after <code>Generate Mesh</code>: the timeline goes to the first frame, <code>Bend Deform GT</code> and the modifier of the chosen solver are switched on again, and what <code>Resume Simulation</code> added is removed. Your shape keys (<code>Save to shape key</code>) are kept, their values go to 0. Then play the timeline, or start <code>Live Simulation</code>, for a new run.</p>
+<h4 id="cold-start-setup">Cold Start Setup<a class="headerlink" href="#cold-start-setup" title="Permanent link">#</a></h4>
+<p>A cloth that starts with full gravity and full sewing force is pulled to the floor or snapped together before it can wrap around the body. So the simulation starts gently (a <em>cold start</em>): gravity, the sewing, the pressure and the shrink grow to 100% over the first frames.</p>
+<p><code>Cold Start Setup</code> opens this table. <code>OK</code> sets the simulation up with these values.</p>
+<p><img alt="Cold start table" src="img/cold_start.jpg" /></p>
+<p>Each row reads from left to right: what grows, its factor, what the factor multiplies, and the frame at which it reaches 100%.</p>
+<table>
+<thead>
+<tr>
+<th>Ramps up</th>
+<th>Factor</th>
+<th>Full at frame</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Gravity</strong></td>
+<td>always 1.0</td>
+<td><code>Cold Start Frames</code></td>
+</tr>
+<tr>
+<td><strong>Sewing Strength</strong></td>
+<td>0.4</td>
+<td><code>Cold Start Frames</code> x factor</td>
+</tr>
+<tr>
+<td><strong>Pressure / Puff</strong></td>
+<td>1.2</td>
+<td>sewing frame x factor</td>
+</tr>
+<tr>
+<td><strong>Shrink</strong></td>
+<td>1.6</td>
+<td>sewing frame x factor</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>Cold Start Frames</strong> - the length of the gentle start. Raise it when the cloth falls before it is sewn.</li>
+<li><strong>Gravity</strong> does not start at frame 0: it begins to grow when the sewing is at half strength (half of <code>Cold Start Frames</code> x <code>Sewing Strength</code>), so the cloth is mostly wrapped around the body before it starts to fall, and it is full at <code>Cold Start Frames</code>.</li>
+<li><strong>Sewing Strength</strong> - a fraction of the cold start: 0.4 closes the seams in the first 40% of it.</li>
+<li><strong>Pressure / Puff</strong> and <strong>Shrink</strong> follow the sewing: a factor above 1 means the cloth is sewn first and is blown up or contracts after that.</li>
+</ul>
+<p>Which solver uses what:</p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Gravity</th>
+<th>Sewing Strength</th>
+<th>Pressure / Puff</th>
+<th>Shrink</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Blender Cloth</td>
+<td>yes</td>
+<td>yes</td>
+<td>yes</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>Geometry Nodes Cloth</td>
+<td>yes</td>
+<td>yes</td>
+<td>yes</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>Style3D</td>
+<td>yes</td>
+<td>yes</td>
+<td>yes</td>
+<td>yes</td>
+</tr>
+</tbody>
+</table>
+<p>Style3D reads the table every time you bake or start a live simulation, so it does not need the <code>Cold Start Setup</code> button.</p>
+<h4 id="bake">Bake<a class="headerlink" href="#bake" title="Permanent link">#</a></h4>
+<p>Bakes the cloth simulation of the active solver to a cache.</p>
+<h4 id="save-to-shape-keys">Save to Shape keys<a class="headerlink" href="#save-to-shape-keys" title="Permanent link">#</a></h4>
+<p>Save the current state of the simulation to a shape key. A small window asks for its name (<code>Stored Sim</code> by default); a key with the same name is replaced, and the window says so. At same time the cloth modifier will be deactivated. Useful when you want to simulate other part of garment, without having to simulate current garment at same time.</p>
+<p>To simulate it again from the start, press <a href="#initialize-simulation">Initialize Simulation</a>.</p>
+<h4 id="run-simulation">Run Simulation<a class="headerlink" href="#run-simulation" title="Permanent link">#</a></h4>
+<p>For the Blender cloth and the Geometry Nodes cloth (Style3D has <code>Live Simulation</code>, see <a href="solvers.html#live-simulation">Cloth Solvers</a>). One button above <code>Bake</code>; its name follows the state of the garment mesh:</p>
+<ul>
+<li><strong>Run Simulation</strong> - plays the timeline, which runs the simulation. A paused simulation goes on from its frame.</li>
+<li><strong>Pause Simulation</strong> - shown while the timeline plays.</li>
+<li><strong>Resume Simulation</strong> - shown when the garment is held by a shape key (after <code>Save to shape key</code> or <code>Update Mesh</code>). See below.</li>
+</ul>
+<h4 id="resume-simulation">Resume Simulation<a class="headerlink" href="#resume-simulation" title="Permanent link">#</a></h4>
+<p>Runs the simulation again from the shape key you saved, so you can fix a problem by hand and go on:</p>
+<ol>
+<li><code>Save to shape key</code> stores the draped pose.</li>
+<li>Edit the key (Edit or Sculpt mode on <code>Stored Sim</code>) and move the intersecting parts out.</li>
+<li>Press <code>Resume Simulation</code>. The cloth starts again from the edited pose and the playback starts.</li>
+</ol>
+<p>The edge lengths of the original garment (the Basis) stay the rest lengths, so the cloth does not keep the shape you edited as its relaxed state. For this the add-on adds a shape key <code>Rest</code> and an empty Geometry Nodes modifier <code>RestShape</code> in front of the cloth. Blender needs the modifier: without it, it ignores the <em>Rest Shape Key</em> setting of the cloth (<a href="https://projects.blender.org/blender/blender/issues/115321">blender issue 115321</a>). This is also why the old way of pulling the cloth with the mouse stopped working, and why the force field is used for it. <code>Initialize Simulation</code> removes both again.</p>
+<p>With the Geometry Nodes cloth the same button switches on <code>Rest From Basis</code> in the <code>GT Cloth</code> modifier and <em>Add Rest Position</em> on the mesh, which does the same job.</p>
+<p>Cold start (gravity, sewing, shrink) runs again from the first frame.</p>
+<h4 id="sewing-patterns">Sewing Patterns<a class="headerlink" href="#sewing-patterns" title="Permanent link">#</a></h4>
+<p><img alt="Sewing Patterns" src="img/gm_sewing_patterns.png" /></p>
+<p>The list of the patterns of the garment.</p>
+<blockquote>
+<p><strong>Note</strong> - An unfilled pattern (<code>Unfill</code> in the <a href="pattern_tools.html#fill-unfill">Pattern Tools</a> panel) gives only its outline: a 3D curve that pattern edges can be sewn to.</p>
+</blockquote>
+<p>With <code>Active Garment Follows Selection</code> (the arrow menu next to the garments list) a click on a pattern of another garment makes that garment the active one.</p>
+<p>Options for Sewing Patterns:</p>
+<ul>
+<li>disable/enable sewing pattern (round radio button).</li>
+<li>add Lattice modifier</li>
+<li>change sewing pattern physics preset (material)</li>
+</ul>
+<h4 id="vertex-groups">Vertex Groups<a class="headerlink" href="#vertex-groups" title="Permanent link">#</a></h4>
+<iframe width="640" height="360" src="https://www.youtube.com/embed/qvdxE6YbOSU?rel=0&start=1220&end=1364&autoplay=0" frameborder="0" allowfullscreen></iframe>
+
+<blockquote>
+<p><strong>Note</strong> - Video is bit old, but vert groups work the same in latest version of Garment Tool.</p>
+</blockquote>
+<p>List of additional vertex groups that can be added on simulated mesh.
+This gives user ability to assign vertex groups to multiple sewing patterns. For example you can create one vertex group that will include all stiffer sewing patterns, or vertex group that will be then deformed by lattice/bend modifier..</p>
+<p>Options for Generated vertex groups:</p>
+<p><img alt="Vertex Groups" src="img/gm_vgroups.png" /></p>
+<ul>
+<li>list of sewing patterns that will use given vertex group</li>
+<li>add lattice modifier to given vertex group</li>
+<li>add/remove vertex group</li>
+</ul>
+              
+            </div>
+          </div><footer>
+    <div class="rst-footer-buttons" role="navigation" aria-label="Footer Navigation">
+        <a href="quick_guide.html" class="btn btn-neutral float-left" title="Quick Start"><span class="icon icon-circle-arrow-left"></span> Previous</a>
+        <a href="pattern_modeling.html" class="btn btn-neutral float-right" title="Pattern Modeling">Next <span class="icon icon-circle-arrow-right"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <!-- Copyright etc -->
+  </div>
+
+  Built with <a href="https://www.mkdocs.org/">MkDocs</a> using a <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a> provided by <a href="https://readthedocs.org">Read the Docs</a>.
+</footer>
+          
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+
+  <div class="rst-versions" role="note" aria-label="Versions">
+  <span class="rst-current-version" data-toggle="rst-current-version">
+    
+    
+      <span><a href="quick_guide.html" style="color: #fcfcfc">&laquo; Previous</a></span>
+    
+    
+      <span><a href="pattern_modeling.html" style="color: #fcfcfc">Next &raquo;</a></span>
+    
+  </span>
+</div>
+    <script src="js/jquery-3.6.0.min.js"></script>
+    <script>var base_url = ".";</script>
+    <script src="js/theme_extra.js"></script>
+    <script src="js/theme.js"></script>
+      <script src="search/main.js"></script>
+    <script>
+        jQuery(function () {
+            SphinxRtdTheme.Navigation.enable(true);
+        });
+    </script>
+
+</body>
+</html>

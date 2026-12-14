@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <link rel="shortcut icon" href="img/favicon.ico" />
+    <title>Pattern Placement - Garment Tool Documentation</title>
+    <link rel="stylesheet" href="css/theme.css" />
+    <link rel="stylesheet" href="css/theme_extra.css" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" />
+        <link href="extra.css" rel="stylesheet" />
+    
+      <script>
+        // Current page data
+        var mkdocs_page_name = "Pattern Placement";
+        var mkdocs_page_input_path = "pattern_placement.md";
+        var mkdocs_page_url = null;
+      </script>
+    
+    <!--[if lt IE 9]>
+      <script src="js/html5shiv.min.js"></script>
+    <![endif]-->
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+      <script>hljs.highlightAll();</script> 
+</head>
+
+<body class="wy-body-for-nav" role="document">
+
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side stickynav">
+    <div class="wy-side-scroll">
+      <div class="wy-side-nav-search">
+          <a href="index.html" class="icon icon-home"> Garment Tool Documentation
+        </a><div role="search">
+  <form id ="rtd-search-form" class="wy-form" action="./search.html" method="get">
+      <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" title="Type search term here" />
+  </form>
+</div>
+      </div>
+
+      <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="index.html">Home</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="quick_guide.html">Quick Start</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="garment_panel.html">Main Panel</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="pattern_modeling.html">Pattern Modeling</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="pattern_tools.html">Pattern Tools</a>
+                </li>
+              </ul>
+              <ul class="current">
+                <li class="toctree-l1 current"><a class="reference internal current" href="#">Pattern Placement</a>
+    <ul class="current">
+    <li class="toctree-l2"><a class="reference internal" href="#place-pattern-on-body">Place Pattern on Body</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#move-origin">Move Origin</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#edit-body-cylinders">Edit Body Cylinders</a>
+    </li>
+    </ul>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="measurements.html">Measurements</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="material_physics.html">Cloth Material Physics</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="solvers.html">Cloth Solvers</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="garments_library.html">Library</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="finalize_stitches.html">Surface Finish</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="bind_project.html">Bind Project Tool</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="faq.html">FAQ</a>
+                </li>
+              </ul>
+      </div>
+    </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap">
+      <nav class="wy-nav-top" role="navigation" aria-label="Mobile navigation menu">
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="index.html">Garment Tool Documentation</a>
+        
+      </nav>
+      <div class="wy-nav-content">
+        <div class="rst-content"><div role="navigation" aria-label="breadcrumbs navigation">
+  <ul class="wy-breadcrumbs">
+    <li><a href="index.html" class="icon icon-home" aria-label="Docs"></a></li>
+      <li class="breadcrumb-item active">Pattern Placement</li>
+    <li class="wy-breadcrumbs-aside">
+    </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+            <div class="section" itemprop="articleBody">
+              
+                <h3 id="pattern-placement">Pattern Placement<a class="headerlink" href="#pattern-placement" title="Permanent link">#</a></h3>
+<p>Helpers to put a pattern around the body, before you bend it with <code>Edit Bend</code>. The body carries a set of <strong>cylinders</strong> (neck, chest, hips, arms, legs): <code>Place Pattern on Body</code> snaps a pattern onto one of them, with its bend already set from the cylinder's radius.</p>
+<p>This is in the <code>Pattern Tools</code> panel (sidebar <code>N</code> &gt; <code>Garment</code> tab), under <code>Body Placement</code>.</p>
+<h4 id="place-pattern-on-body">Place Pattern on Body<a class="headerlink" href="#place-pattern-on-body" title="Permanent link">#</a></h4>
+<ol>
+<li>Select the pattern and press <code>Place Pattern on Body</code>.</li>
+<li>Move the mouse over a cylinder: the pattern follows it, its origin on the wall, its Y axis along the cylinder. <code>Ctrl</code> snaps to 45 degree steps and to the quarters of the cylinder's height. <code>Shift</code> + wheel changes the <code>Distance from Body</code>. <code>F</code> turns the pattern to face the other way.</li>
+<li>Click or <code>Enter</code> to confirm.</li>
+</ol>
+<p>The bend radius and factor are set from the cylinder, and show in the <code>Body Placement</code> panel. Press <code>Generate Mesh</code> to see the pattern wrapped around the body.</p>
+<p>With <code>Mirror</code> on, the <code>.L</code> / <code>.R</code> partner pattern is placed on the mirrored cylinder at the same time.</p>
+<video style="width:100%;max-width:865px;display:block;margin:auto" controls loop muted src="./video/pattern_placement.mp4" type="video/mp4"></video>
+<p><em>Place Pattern on Body: click, move the mouse onto a cylinder, click to confirm</em></p>
+<h4 id="move-origin">Move Origin<a class="headerlink" href="#move-origin" title="Permanent link">#</a></h4>
+<p>The bend of a pattern turns around the <strong>origin of the pattern object</strong>. <code>Move Origin</code> moves the origin (the points stay where they are): drag it with the mouse, or use the menu next to it to put it at the 3D cursor, the middle of the selection, the middle of the whole pattern, or the mirror axis.</p>
+<h4 id="edit-body-cylinders">Edit Body Cylinders<a class="headerlink" href="#edit-body-cylinders" title="Permanent link">#</a></h4>
+<p>Click a limb of the body at one end, then at the other end: a cylinder is fitted to the mesh between the two clicks. <code>X</code> / <code>Del</code> removes the cylinder under the mouse, <code>Shift</code> + wheel makes it thicker or thinner. With <code>Mirror</code> on, the cylinder on the other side follows.</p>
+<p><code>Add Body Cylinders</code> gives a body mesh the set that comes with the add-on: the base <code>Male Body</code> gets its own, any other mesh the same set scaled to the length of its legs (feet to crotch, so a body without a head fits too). Correct it with <code>Edit Body Cylinders</code>. <code>Reset Body Cylinders</code> replaces an existing set the same way.</p>
+<p>The eye icon next to <code>Edit Body Cylinders</code> shows or hides the cylinders in the viewport.</p>
+<blockquote>
+<p><strong>Note</strong> - The cylinders are only a placement helper. The actual bend of the generated mesh still comes from <code>Edit Bend</code> and the pattern's <code>Bend Factor</code> / <code>Bend Axis</code>.</p>
+</blockquote>
+              
+            </div>
+          </div><footer>
+    <div class="rst-footer-buttons" role="navigation" aria-label="Footer Navigation">
+        <a href="pattern_tools.html" class="btn btn-neutral float-left" title="Pattern Tools"><span class="icon icon-circle-arrow-left"></span> Previous</a>
+        <a href="measurements.html" class="btn btn-neutral float-right" title="Measurements">Next <span class="icon icon-circle-arrow-right"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <!-- Copyright etc -->
+  </div>
+
+  Built with <a href="https://www.mkdocs.org/">MkDocs</a> using a <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a> provided by <a href="https://readthedocs.org">Read the Docs</a>.
+</footer>
+          
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+
+  <div class="rst-versions" role="note" aria-label="Versions">
+  <span class="rst-current-version" data-toggle="rst-current-version">
+    
+    
+      <span><a href="pattern_tools.html" style="color: #fcfcfc">&laquo; Previous</a></span>
+    
+    
+      <span><a href="measurements.html" style="color: #fcfcfc">Next &raquo;</a></span>
+    
+  </span>
+</div>
+    <script src="js/jquery-3.6.0.min.js"></script>
+    <script>var base_url = ".";</script>
+    <script src="js/theme_extra.js"></script>
+    <script src="js/theme.js"></script>
+      <script src="search/main.js"></script>
+    <script>
+        jQuery(function () {
+            SphinxRtdTheme.Navigation.enable(true);
+        });
+    </script>
+
+</body>
+</html>

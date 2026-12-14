@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <link rel="shortcut icon" href="img/favicon.ico" />
+    <title>Pattern Modeling - Garment Tool Documentation</title>
+    <link rel="stylesheet" href="css/theme.css" />
+    <link rel="stylesheet" href="css/theme_extra.css" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" />
+        <link href="extra.css" rel="stylesheet" />
+    
+      <script>
+        // Current page data
+        var mkdocs_page_name = "Pattern Modeling";
+        var mkdocs_page_input_path = "pattern_modeling.md";
+        var mkdocs_page_url = null;
+      </script>
+    
+    <!--[if lt IE 9]>
+      <script src="js/html5shiv.min.js"></script>
+    <![endif]-->
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+      <script>hljs.highlightAll();</script> 
+</head>
+
+<body class="wy-body-for-nav" role="document">
+
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side stickynav">
+    <div class="wy-side-scroll">
+      <div class="wy-side-nav-search">
+          <a href="index.html" class="icon icon-home"> Garment Tool Documentation
+        </a><div role="search">
+  <form id ="rtd-search-form" class="wy-form" action="./search.html" method="get">
+      <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" title="Type search term here" />
+  </form>
+</div>
+      </div>
+
+      <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="index.html">Home</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="quick_guide.html">Quick Start</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="garment_panel.html">Main Panel</a>
+                </li>
+              </ul>
+              <ul class="current">
+                <li class="toctree-l1 current"><a class="reference internal current" href="#">Pattern Modeling</a>
+    <ul class="current">
+    <li class="toctree-l2"><a class="reference internal" href="#how-to-start">How to start</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#header-buttons">Header buttons</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#mirror-auto-merge-attach">Mirror, Auto Merge, Attach</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#hotkeys">Hotkeys</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#change-the-hotkeys">Change the hotkeys</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#move-and-bend">Move and bend</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#add-a-sewing-pattern">Add a sewing pattern</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#overlay-settings">Overlay Settings</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#pattern-tools-panel">Pattern Tools panel</a>
+    </li>
+    </ul>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="pattern_tools.html">Pattern Tools</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="pattern_placement.html">Pattern Placement</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="measurements.html">Measurements</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="material_physics.html">Cloth Material Physics</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="solvers.html">Cloth Solvers</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="garments_library.html">Library</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="finalize_stitches.html">Surface Finish</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="bind_project.html">Bind Project Tool</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="faq.html">FAQ</a>
+                </li>
+              </ul>
+      </div>
+    </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap">
+      <nav class="wy-nav-top" role="navigation" aria-label="Mobile navigation menu">
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="index.html">Garment Tool Documentation</a>
+        
+      </nav>
+      <div class="wy-nav-content">
+        <div class="rst-content"><div role="navigation" aria-label="breadcrumbs navigation">
+  <ul class="wy-breadcrumbs">
+    <li><a href="index.html" class="icon icon-home" aria-label="Docs"></a></li>
+      <li class="breadcrumb-item active">Pattern Modeling</li>
+    <li class="wy-breadcrumbs-aside">
+    </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+            <div class="section" itemprop="articleBody">
+              
+                <h3 id="pattern-modeling">Pattern Modeling<a class="headerlink" href="#pattern-modeling" title="Permanent link">#</a></h3>
+<p>The <code>Pattern Modeling</code> tool is the main way to draw and edit 2D sewing patterns. It works in <strong>Object Mode</strong>, directly on the pattern curves. You do not need to enter Edit Mode.</p>
+<p>Sewings, notches and pins stay on the pattern while you edit it.</p>
+<p>Every tool is described, with videos, on the <a href="pattern_tools.html">Pattern Tools</a> page. This page has the header, the keys and the mouse editing.</p>
+<p><img alt="Pattern Modeling tool" src="img/pm_overview.jpg" />
+<em>The tool icon in the toolbar (left) and the tool options in the header (top)</em></p>
+<h4 id="how-to-start">How to start<a class="headerlink" href="#how-to-start" title="Permanent link">#</a></h4>
+<ol>
+<li>Select one or more patterns. The tool only works on <strong>selected</strong> patterns.</li>
+<li>Click the shirt icon in the toolbar (press <code>T</code> if the toolbar is hidden).</li>
+<li>Points of the selected patterns are now drawn as white squares. Move the mouse over a point or a segment: it turns green.</li>
+</ol>
+<p>To leave the tool, pick any other tool in the toolbar.</p>
+<h4 id="header-buttons">Header buttons<a class="headerlink" href="#header-buttons" title="Permanent link">#</a></h4>
+<table>
+<thead>
+<tr>
+<th>Button</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Points / Segments / Island</td>
+<td>What you can select: points, segments (the line between two points) or whole pieces. Keys <code>1</code>, <code>2</code>, <code>3</code>. Hold <code>Shift</code> to use more than one.</td>
+</tr>
+<tr>
+<td>Mirror</td>
+<td>Mirror Lock: every edit is also done on the other side of the pattern. The arrow next to it opens <code>Clip</code> and <code>Merge at Center</code>. See <a href="#mirror-auto-merge-attach">Mirror, Auto Merge, Attach</a>.</td>
+</tr>
+<tr>
+<td>Auto Merge</td>
+<td>A point that you move onto its neighbour is merged with it.</td>
+</tr>
+<tr>
+<td>Attach</td>
+<td>Inner lines stay attached to the outline.</td>
+</tr>
+<tr>
+<td>Overlays</td>
+<td>Four switches: bezier handles (key <code>V</code>), the sewings of the active garment, <code>Measures</code> (measure lines, see <a href="measurements.html">Measurements</a>) and the body measurements.</td>
+</tr>
+<tr>
+<td>Pivot</td>
+<td>The center of Rotate and Scale.</td>
+</tr>
+<tr>
+<td>Snap</td>
+<td>What <code>Ctrl</code> snaps to in Move and Slide: points, segment centers, segments.</td>
+</tr>
+<tr>
+<td>Hotkeys</td>
+<td>Opens the list of all keys (right end of the header).</td>
+</tr>
+</tbody>
+</table>
+<h4 id="mirror-auto-merge-attach">Mirror, Auto Merge, Attach<a class="headerlink" href="#mirror-auto-merge-attach" title="Permanent link">#</a></h4>
+<p>Switches in the tool header. They are also at the top of the <code>Pattern Tools</code> panel.</p>
+<ul>
+<li><strong>Mirror</strong> - every edit is also done on the other side of the pattern. The mirror line is the pattern center (local X = 0), a dotted yellow line shows it. What will follow your selection is drawn faded on the other side. Curves are matched as a whole: a curve and its mirror twin are paired point by point, and a hole that has no twin on the other side is not dragged along. The arrow next to the button opens two options:<ul>
+<li><strong>Clip</strong> - a point that you move across the mirror line stops on it.</li>
+<li><strong>Merge at Center</strong> - lines that you move onto the mirror line and that meet there become one curve when you confirm (a line whose two ends meet there is closed). Only what you moved is merged: pairs that already touched stay separate.</li>
+</ul>
+</li>
+<li><strong>Auto Merge</strong> - a point that you move onto its neighbour on the same curve is merged with it. The shape of the curve is kept.</li>
+<li><strong>Keep Sewings</strong> - when one end of a segment moves, the sewings on it keep their length. Without it they stretch with the segment.</li>
+<li><strong>Apply Scale</strong> (red, only shown when needed) - a selected pattern is scaled differently in X and Y, so a typed length depends on its direction. Click it to apply the scale to the curves: nothing moves, and linked duplicates and the mirrored partner follow.</li>
+<li><strong>Attach</strong> - inner lines stay attached to the outline: when the outline or a line changes, the line ends are extended to the outline and what sticks out is cut. A line that you move yourself is only cut where it leaves the pattern. A pattern with several pieces (islands): a line is only attached to the outline, holes and other inner lines of its own piece.</li>
+</ul>
+<p>Mirror works with <a href="#move-and-bend">Move and bend</a>, <a href="pattern_tools.html#bevel">Bevel</a>, <a href="pattern_tools.html#offset">Offset</a>, <a href="pattern_tools.html#dart">Dart</a>, <a href="pattern_tools.html#connect">Connect</a>, the <a href="pattern_tools.html#knife">Knife</a>, <a href="pattern_tools.html#sew-segments">Sew Segments</a> and <code>Edit Sewings</code>.</p>
+<p><img alt="Mirror options" src="img/pm_mirror.jpg" />
+<em>The arrow next to <code>Mirror</code> opens <code>Clip</code> and <code>Merge at Center</code></em></p>
+<h4 id="hotkeys">Hotkeys<a class="headerlink" href="#hotkeys" title="Permanent link">#</a></h4>
+<p>The same list opens from the <code>Hotkeys</code> button in the header. Type in its search field to find a key or a function, for example <code>slide</code>.</p>
+<p><img alt="Hotkeys popup" src="img/pm_hotkeys.jpg" /></p>
+<p><strong>Select</strong></p>
+<table>
+<thead>
+<tr>
+<th>Key</th>
+<th>Action</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>RMB</code></td>
+<td>Select a point, a segment or a pattern. <code>Shift</code> adds or removes. When points (or segments) lie on top of each other, a label such as <code>1 / 2</code> shows under the mouse, and repeated clicks select them one after the other.</td>
+</tr>
+<tr>
+<td><code>Alt</code> + <code>RMB</code></td>
+<td>Select the whole curve under the mouse.</td>
+</tr>
+<tr>
+<td><code>Ctrl</code> + <code>RMB</code></td>
+<td>Select the path from the active point or segment to the clicked one.</td>
+</tr>
+<tr>
+<td><code>Ctrl</code> + <code>L</code></td>
+<td>Select linked: the whole curves of the selection.</td>
+</tr>
+<tr>
+<td><code>A</code> / <code>Alt</code> + <code>A</code> / <code>Ctrl</code> + <code>I</code></td>
+<td>Select all / none / invert.</td>
+</tr>
+<tr>
+<td><code>B</code> / <code>C</code></td>
+<td>Box select / circle select. With <code>Alt</code>: remove.</td>
+</tr>
+<tr>
+<td><code>Ctrl</code> + <code>LMB</code> drag</td>
+<td>Lasso select. With <code>Shift</code>: remove.</td>
+</tr>
+<tr>
+<td><code>LMB</code> drag on empty space</td>
+<td>Box select. With <code>Shift</code>: add.</td>
+</tr>
+<tr>
+<td><code>1</code> / <code>2</code> / <code>3</code></td>
+<td>Select points / segments / islands. With <code>Shift</code>: combine.</td>
+</tr>
+<tr>
+<td><code>Shift</code> + <code>G</code></td>
+<td>Select similar segments. See <a href="pattern_tools.html#select">Select</a>.</td>
+</tr>
+<tr>
+<td><code>H</code> / <code>Shift</code> + <code>H</code> / <code>Alt</code> + <code>H</code></td>
+<td>Hide the selected / the unselected inner curves, show all. See <a href="pattern_tools.html#select">Select</a>.</td>
+</tr>
+<tr>
+<td><code>Tab</code></td>
+<td>Edit Mode. The selection is kept.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Move</strong></p>
+<table>
+<thead>
+<tr>
+<th>Key</th>
+<th>Action</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>G</code></td>
+<td>Move. <code>X</code> / <code>Y</code> (or hold <code>MMB</code>) lock the axis, <code>T</code> moves along the curve direction, <code>N</code> across it, <code>Alt</code> snaps to 45 degrees, <code>Ctrl</code> snaps, type a number for the distance in cm.</td>
+</tr>
+<tr>
+<td><code>G</code> <code>G</code></td>
+<td>Slide a point along its segment. <code>C</code> locks it to the segment, <code>T</code> makes the extension straight.</td>
+</tr>
+<tr>
+<td><code>R</code> / <code>S</code></td>
+<td>Rotate / scale about the pivot.</td>
+</tr>
+<tr>
+<td><code>LMB</code> drag</td>
+<td>On a point: move it. On a segment: bend it. See <a href="#move-and-bend">Move and bend</a>.</td>
+</tr>
+<tr>
+<td><code>E</code></td>
+<td>Extrude. Selected outline segments: see <a href="pattern_tools.html#extrude">Extrude</a>. One selected point: a new point at the end of an open line, or a new inner line from any other point.</td>
+</tr>
+<tr>
+<td><code>J</code></td>
+<td>Connect the two selected points. See <a href="pattern_tools.html#connect">Connect</a>.</td>
+</tr>
+<tr>
+<td><code>Shift</code> + <code>D</code></td>
+<td>Duplicate the selection and move the copy. See <a href="pattern_tools.html#duplicate-delete">Duplicate, Delete</a>.</td>
+</tr>
+<tr>
+<td><code>V</code> / <code>Ctrl</code> + <code>V</code></td>
+<td>Show handles / choose the handle type. See <a href="pattern_tools.html#handle-type">Handle Type</a>.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Points and segments</strong></p>
+<table>
+<thead>
+<tr>
+<th>Key</th>
+<th>Action</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Double click</td>
+<td>Add a point on a segment.</td>
+</tr>
+<tr>
+<td><code>X</code> / <code>Del</code></td>
+<td>Delete the selected points. One selected segment (or, with nothing selected, the segment under the mouse) is made straight; a run of neighbouring segments becomes one segment. See <a href="pattern_tools.html#duplicate-delete">Duplicate, Delete</a>.</td>
+</tr>
+<tr>
+<td><code>Alt</code> + <code>S</code></td>
+<td>Shrink / fatten the selected segments. See <a href="pattern_tools.html#extrude">Extrude</a>.</td>
+</tr>
+<tr>
+<td><code>I</code></td>
+<td>Inset: the same as Offset. See <a href="pattern_tools.html#offset">Offset</a>.</td>
+</tr>
+<tr>
+<td><code>Ctrl</code> + <code>B</code></td>
+<td>Bevel (round) the selected corners: the mouse sets the size. See <a href="pattern_tools.html#bevel">Bevel</a>.</td>
+</tr>
+<tr>
+<td><code>O</code></td>
+<td>Offset the selected segments: starts at once, the mouse sets the distance. <code>Shift</code> + <code>O</code>: move the line instead of copying it. See <a href="pattern_tools.html#offset">Offset</a>.</td>
+</tr>
+<tr>
+<td><code>L</code></td>
+<td>Length of the segment under the mouse: type it, or match the sewn partner.</td>
+</tr>
+<tr>
+<td><code>M</code></td>
+<td>Measure two points, one segment or two segments. See <a href="measurements.html">Measurements</a>.</td>
+</tr>
+<tr>
+<td><code>Shift</code> + <code>M</code></td>
+<td>Measure line. With selected segments: their total length. See <a href="measurements.html">Measurements</a>.</td>
+</tr>
+<tr>
+<td><code>D</code></td>
+<td>Dart: click a segment or a point, then set the size. See <a href="pattern_tools.html#dart">Dart</a>.</td>
+</tr>
+<tr>
+<td><code>Shift</code> + <code>N</code></td>
+<td>Notch on / off. See <a href="pattern_tools.html#notches">Notches</a>.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Cut and join</strong></p>
+<table>
+<thead>
+<tr>
+<th>Key</th>
+<th>Action</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>K</code></td>
+<td>Knife: click points to cut the pattern, <code>Enter</code> to finish. See <a href="pattern_tools.html#knife">Knife</a>.</td>
+</tr>
+<tr>
+<td><code>Alt</code> + <code>V</code></td>
+<td>Rip the selected point. See <a href="pattern_tools.html#rip">Rip</a>.</td>
+</tr>
+<tr>
+<td><code>Shift</code> + <code>K</code></td>
+<td>Slice the pattern along the selected inner line. See <a href="pattern_tools.html#slice-by-curve">Slice by Curve</a>.</td>
+</tr>
+<tr>
+<td><code>Alt</code> + <code>K</code></td>
+<td>Slash and Spread along the selected inner line. See <a href="pattern_tools.html#slash-and-spread">Slash and Spread</a>.</td>
+</tr>
+<tr>
+<td><code>P</code></td>
+<td>Separate the selection into a new pattern. See <a href="pattern_tools.html#separate-join-objects">Separate, Join Objects</a>.</td>
+</tr>
+<tr>
+<td><code>F</code></td>
+<td>Connect two line ends, draw a line through selected outline points, join two pieces, or fill a notch. See <a href="pattern_tools.html#bridge-pieces-fill-a-notch">Bridge Pieces</a>.</td>
+</tr>
+<tr>
+<td><code>Shift</code> + <code>F</code></td>
+<td>Sew the two selected segments. Again: remove the sewing. See <a href="pattern_tools.html#sew-segments">Sew Segments</a>.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Add</strong></p>
+<table>
+<thead>
+<tr>
+<th>Key</th>
+<th>Action</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>Shift</code> + <code>A</code></td>
+<td>Add menu: base body (<code>Male Body</code>), sewing pattern, hole, inner line. See <a href="#add-a-sewing-pattern">Add a sewing pattern</a>.</td>
+</tr>
+<tr>
+<td><code>Shift</code> + <code>P</code></td>
+<td>Edit Pins: click two places to make a pin. See <a href="pattern_tools.html#pins">Pins</a>.</td>
+</tr>
+<tr>
+<td><code>Shift</code> + <code>Q</code></td>
+<td>Favorites menu.</td>
+</tr>
+</tbody>
+</table>
+<p>The status bar at the bottom of the window shows how much is selected, for example <code>Points 2 / 87   Segments 1 / 85</code> (selected / all, of the selected patterns), and <code>Handles 1</code> while a handle is selected.</p>
+<h4 id="change-the-hotkeys">Change the hotkeys<a class="headerlink" href="#change-the-hotkeys" title="Permanent link">#</a></h4>
+<p>The keys of the tool are normal Blender keymap items. Open <code>Edit &gt; Preferences &gt; Keymap</code>, then <code>3D View &gt; Object Mode &gt; 3D View Tool: Object, Pattern Modeling</code>, and click a key to change it. The <code>Hotkeys</code> list of the tool shows the keys you set.</p>
+<p><img alt="Keymap of the Pattern Modeling tool" src="img/pm_keymap.jpg" /></p>
+<blockquote>
+<p><strong>Note</strong> - Keys that work inside a running tool (for example <code>X</code> / <code>Y</code> in Move, <code>N</code> in Extrude) cannot be changed.</p>
+</blockquote>
+<p>The help box of a running tool (Move, Slide, Bevel...) can be collapsed to its title: click it, or press <code>H</code>.</p>
+<h4 id="move-and-bend">Move and bend<a class="headerlink" href="#move-and-bend" title="Permanent link">#</a></h4>
+<ul>
+<li>Drag a <strong>point</strong> with <code>LMB</code> to move it.</li>
+<li>Drag a <strong>segment</strong> with <code>LMB</code> to bend it.</li>
+<li>Press <code>G</code> to move everything that is selected.</li>
+<li>Hold <code>Ctrl</code> to snap: the moved point jumps to the point, segment center or segment under the mouse. Choose what to snap to in the <code>Snap</code> popup of the header.</li>
+<li>Turn on <code>Handles</code> (key <code>V</code>) to see the bezier handles. Select a handle with <code>RMB</code> and move it with <code>G</code>.</li>
+</ul>
+<p>The <a href="#mirror-auto-merge-attach">Mirror</a> options change how a move works at the mirror line.</p>
+<video style="width:100%;max-width:700px;display:block;margin:auto" controls loop muted src="./video/pm_move_bend.mp4" type="video/mp4"></video>
+
+<p><img alt="Bezier handles" src="img/pm_handles.jpg" />
+<em>Handles are drawn as yellow rings</em></p>
+<h4 id="add-a-sewing-pattern">Add a sewing pattern<a class="headerlink" href="#add-a-sewing-pattern" title="Permanent link">#</a></h4>
+<p><code>Shift</code> + <code>A</code> &gt; <code>Male Body</code> adds a base body to dress, at the 3D cursor, with a Collision modifier already on it. It is also in Blender's own Add menu.</p>
+<p><code>Shift</code> + <code>A</code> &gt; <code>Add Sewing Pattern</code> adds a ready pattern: Plane, Shirt, Sleeve, Pants, Collar. They are only the 2D patterns, without sewings.</p>
+<p>To add your own: select one or more patterns and choose <code>Save Selected as Preset...</code> in the same menu. The name is taken from the active pattern. <code>Remove Preset</code> removes your presets.</p>
+<h4 id="overlay-settings">Overlay Settings<a class="headerlink" href="#overlay-settings" title="Permanent link">#</a></h4>
+<p>The <code>Overlay Settings</code> panel (sidebar <code>N</code> &gt; <code>Garment</code> tab) changes what is drawn on the patterns. The same options are in the <code>Overlays</code> popup of the tool header.</p>
+<p><img alt="Overlay Settings" src="img/pm_overlay.jpg" /></p>
+<ul>
+<li><strong>Sewings Overlay</strong> - show the sewings of the active garment. Every sewing has its own color on both segments.</li>
+<li><strong>Stitch Lines</strong> - the white lines between the two sides of a sewing.</li>
+<li><strong>Same Color for Mirrored Seams</strong> - a sewing and its mirror image on the other side share one color.</li>
+<li><strong>Color Seed</strong> - another set of colors.</li>
+<li><strong>Handles</strong> - none, only the handles of the selection, or all (key <code>V</code> switches between none and selected).</li>
+<li><strong>Measures / Body Measures</strong> - show the measurements, see <a href="measurements.html">Measurements</a>.</li>
+<li><strong>Depth Bias</strong> - increase it if the colored lines flicker or hide behind the cloth.</li>
+</ul>
+<h4 id="pattern-tools-panel">Pattern Tools panel<a class="headerlink" href="#pattern-tools-panel" title="Permanent link">#</a></h4>
+<p>The <code>Pattern Tools</code> panel in the sidebar (<code>N</code> &gt; <code>Garment</code> tab) has the same tools as buttons. The buttons work on the current selection. Every button is described on the <a href="pattern_tools.html">Pattern Tools</a> page.</p>
+<p><img alt="Pattern Tools panel" src="img/pm_panel.jpg" /></p>
+<table>
+<thead>
+<tr>
+<th>Part</th>
+<th>Buttons</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Top</td>
+<td>Mirror (with <code>Clip</code> and <code>Merge</code> at center), Auto Merge, Attach, Keep Sewings. <code>Symmetrize</code>, <code>Flip</code>, <code>Duplicate</code>, <code>Duplicate Sewn</code>, <code>Cut in Half</code>, <code>Fill</code> / <code>Unfill</code>, <code>Flatten Layout</code>.</td>
+</tr>
+<tr>
+<td>Select</td>
+<td>Select mode, All / None / Invert, Linked, Similar, Handles.</td>
+</tr>
+<tr>
+<td>Points and Segments</td>
+<td>Subdivide, Straighten, Connect, Weld, Bevel, Offset, Extrude, Duplicate, Delete, Handle Type, Notch, Sew Segments, Measure.</td>
+</tr>
+<tr>
+<td>Cut and Join</td>
+<td>Knife, Slice by Curve, Slash and Spread, Bridge Pieces, Separate, Join Objects.</td>
+</tr>
+<tr>
+<td>Inner Lines and Pins</td>
+<td>Draw Line, Match to Boundary, Trim / Extend to Curve, Toggle Inner, Remove Duplicate Curves, Pin Selected Points.</td>
+</tr>
+<tr>
+<td>Body Placement</td>
+<td>Snap a pattern onto a body cylinder before bending it. See <a href="pattern_placement.html">Pattern Placement</a>.</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>Note</strong> - Tools that need the mouse position (Dart, segment length, add a point) are only on the hotkeys.</p>
+</blockquote>
+              
+            </div>
+          </div><footer>
+    <div class="rst-footer-buttons" role="navigation" aria-label="Footer Navigation">
+        <a href="garment_panel.html" class="btn btn-neutral float-left" title="Main Panel"><span class="icon icon-circle-arrow-left"></span> Previous</a>
+        <a href="pattern_tools.html" class="btn btn-neutral float-right" title="Pattern Tools">Next <span class="icon icon-circle-arrow-right"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <!-- Copyright etc -->
+  </div>
+
+  Built with <a href="https://www.mkdocs.org/">MkDocs</a> using a <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a> provided by <a href="https://readthedocs.org">Read the Docs</a>.
+</footer>
+          
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+
+  <div class="rst-versions" role="note" aria-label="Versions">
+  <span class="rst-current-version" data-toggle="rst-current-version">
+    
+    
+      <span><a href="garment_panel.html" style="color: #fcfcfc">&laquo; Previous</a></span>
+    
+    
+      <span><a href="pattern_tools.html" style="color: #fcfcfc">Next &raquo;</a></span>
+    
+  </span>
+</div>
+    <script src="js/jquery-3.6.0.min.js"></script>
+    <script>var base_url = ".";</script>
+    <script src="js/theme_extra.js"></script>
+    <script src="js/theme.js"></script>
+      <script src="search/main.js"></script>
+    <script>
+        jQuery(function () {
+            SphinxRtdTheme.Navigation.enable(true);
+        });
+    </script>
+
+</body>
+</html>

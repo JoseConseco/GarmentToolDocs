@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <link rel="shortcut icon" href="img/favicon.ico" />
+    <title>Library - Garment Tool Documentation</title>
+    <link rel="stylesheet" href="css/theme.css" />
+    <link rel="stylesheet" href="css/theme_extra.css" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" />
+        <link href="extra.css" rel="stylesheet" />
+    
+      <script>
+        // Current page data
+        var mkdocs_page_name = "Library";
+        var mkdocs_page_input_path = "garments_library.md";
+        var mkdocs_page_url = null;
+      </script>
+    
+    <!--[if lt IE 9]>
+      <script src="js/html5shiv.min.js"></script>
+    <![endif]-->
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+      <script>hljs.highlightAll();</script> 
+</head>
+
+<body class="wy-body-for-nav" role="document">
+
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side stickynav">
+    <div class="wy-side-scroll">
+      <div class="wy-side-nav-search">
+          <a href="index.html" class="icon icon-home"> Garment Tool Documentation
+        </a><div role="search">
+  <form id ="rtd-search-form" class="wy-form" action="./search.html" method="get">
+      <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" title="Type search term here" />
+  </form>
+</div>
+      </div>
+
+      <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="index.html">Home</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="quick_guide.html">Quick Start</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="garment_panel.html">Main Panel</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="pattern_modeling.html">Pattern Modeling</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="pattern_tools.html">Pattern Tools</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="pattern_placement.html">Pattern Placement</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="measurements.html">Measurements</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="material_physics.html">Cloth Material Physics</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="solvers.html">Cloth Solvers</a>
+                </li>
+              </ul>
+              <ul class="current">
+                <li class="toctree-l1 current"><a class="reference internal current" href="#">Library</a>
+    <ul class="current">
+    <li class="toctree-l2"><a class="reference internal" href="#library-location">Library location</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#garments">Garments</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#storing-your-own-garment">Storing your own garment</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#image-decals">Image Decals</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#curve-decals">Curve Decals</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#meshes">Meshes</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#fabric-materials">Fabric Materials</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#loading-materials">Loading materials</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#usage">Usage</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#license">License</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#managing-categories-and-presets">Managing categories and presets</a>
+    </li>
+    </ul>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="finalize_stitches.html">Surface Finish</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="bind_project.html">Bind Project Tool</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="faq.html">FAQ</a>
+                </li>
+              </ul>
+      </div>
+    </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap">
+      <nav class="wy-nav-top" role="navigation" aria-label="Mobile navigation menu">
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="index.html">Garment Tool Documentation</a>
+        
+      </nav>
+      <div class="wy-nav-content">
+        <div class="rst-content"><div role="navigation" aria-label="breadcrumbs navigation">
+  <ul class="wy-breadcrumbs">
+    <li><a href="index.html" class="icon icon-home" aria-label="Docs"></a></li>
+      <li class="breadcrumb-item active">Library</li>
+    <li class="wy-breadcrumbs-aside">
+    </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+            <div class="section" itemprop="articleBody">
+              
+                <h3 id="library">Library<a class="headerlink" href="#library" title="Permanent link">#</a></h3>
+<p>The <code>Library</code> panel loads ready-made things into your file: whole garments, pictures and outlines for decals, small meshes such as buttons, and fabric materials. You can also store your own garments in it.</p>
+<p>The library is a folder on your drive. Each sub-folder is a category. The top half of the panel picks the category, the bottom half shows what is inside.</p>
+<p><img alt="Library panel" src="img/gm_lib_panel.jpg" />
+<em>The categories of the library. Click a folder to open it, the arrow at the top goes back</em></p>
+<p><img alt="Library categories" src="img/gm_lib_categories.jpg" />
+<em>The same panel in five categories: a garment, an image decal, a curve decal, a mesh and a fabric material</em></p>
+<table>
+<thead>
+<tr>
+<th>Category</th>
+<th>Folders in the shipped library</th>
+<th>What the button does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="#garments">Garments</a></td>
+<td><code>Tops</code>, <code>Bottoms</code>, <code>Simple outfits</code></td>
+<td><code>Append</code> adds the garment with its patterns and sewings.</td>
+</tr>
+<tr>
+<td><a href="#image-decals">Image Decals</a></td>
+<td><code>Image Decals</code></td>
+<td><code>Add as Decal</code> puts the picture on the garment mesh.</td>
+</tr>
+<tr>
+<td><a href="#curve-decals">Curve Decals</a></td>
+<td><code>Curve Decals</code></td>
+<td><code>Add as Stitches Decal</code> stitches the outline onto the garment mesh.</td>
+</tr>
+<tr>
+<td><a href="#meshes">Meshes</a></td>
+<td><code>Meshes</code></td>
+<td><code>Append</code> adds the object at the 3D cursor.</td>
+</tr>
+<tr>
+<td><a href="#fabric-materials">Fabric Materials</a></td>
+<td><code>FabricMaterials</code></td>
+<td><code>Append</code> replaces the active material of the active mesh.</td>
+</tr>
+</tbody>
+</table>
+<p>The panel decides by the file, not by the folder name: a <code>.blend</code> with a garment is a garment, a picture is an image decal, an <code>.svg</code> is a curve decal. You can make your own folders and mix them.</p>
+<p>Type in the search field above the thumbnails to show only the entries with that text in their name.</p>
+<h4 id="library-location">Library location<a class="headerlink" href="#library-location" title="Permanent link">#</a></h4>
+<p>User Preferences &gt; Add-ons &gt; Garment Tool &gt; Library tab.</p>
+<p>You can set up several library folders there (<code>+</code> adds one, each has a name). With more than one, the panel shows a row of buttons at the top to switch between them.</p>
+<blockquote>
+<p><strong>Note</strong>: The library zip file <strong>has to be downloaded from Gumroad</strong>. Use the download link that you got from Gumroad after your purchase, and extract the zip somewhere on your drive. Then set the <strong>library path</strong> in the add-on preferences to that folder.</p>
+</blockquote>
+<p><img alt="Library path" src="img/gm_lib_prefs.png" /></p>
+<h4 id="garments">Garments<a class="headerlink" href="#garments" title="Permanent link">#</a></h4>
+<p><code>Append</code> adds the garment to the file: its patterns, its sewings and its entry in the Garments list. Then press <code>Generate Mesh</code>.</p>
+<p><img alt="Garments of the library" src="img/gm_lib_garments.jpg" /></p>
+<h5 id="storing-your-own-garment">Storing your own garment<a class="headerlink" href="#storing-your-own-garment" title="Permanent link">#</a></h5>
+<ol>
+<li>Open the presets [<strong>☰</strong>] menu and choose <code>Store preset</code>.</li>
+<li>Type the preset name. To store several garments in one preset, <code>Shift</code> select their names.</li>
+<li>Drag a rectangle in the 3D Viewport around the area for the thumbnail, then press <code>Enter</code>.</li>
+</ol>
+<p><img alt="Thumbnail of a preset" src="img/generating_preset_thumbnail.png" /></p>
+<h4 id="image-decals">Image Decals<a class="headerlink" href="#image-decals" title="Permanent link">#</a></h4>
+<p>A picture file in a library folder is an entry too. For a picture the <code>Append</code> button is replaced by:</p>
+<ul>
+<li><strong>Add as Decal</strong> - puts the picture on the garment mesh and opens the decal editor. The garment mesh is selected for you; it must be visible.</li>
+<li><strong>Import Image</strong> - only loads the picture into the file.</li>
+</ul>
+<p>More about placing and editing: <a href="finalize_stitches.html#image-decals">Image decals</a>.</p>
+<p>To make your own pictures, <a href="https://github.com/JoseConseco/TurboTiler">TurboTiler</a> is a free add-on that can bake tiling textures and decals (both image decalal and svg ones - used for stitches decals).</p>
+<p><img alt="Image decals of the library" src="img/gm_lib_decals.jpg" /></p>
+<h4 id="curve-decals">Curve Decals<a class="headerlink" href="#curve-decals" title="Permanent link">#</a></h4>
+<p>An <code>.svg</code> file is an outline. <strong>Add as Stitches Decal</strong> turns it into a curve and stitches along it on the garment mesh, like embroidery. Only <code>&lt;path&gt;</code> elements of the file are read.</p>
+<p>More about placing and editing: <a href="finalize_stitches.html#stitches-decals">Stitches decals</a>.</p>
+<p><a href="https://github.com/JoseConseco/TurboTiler">TurboTiler</a> can generate the <code>.svg</code> outlines. It is a free add-on by the same author.</p>
+<p><img alt="Curve decals of the library" src="img/gm_lib_curve_decals.jpg" /></p>
+<h4 id="meshes">Meshes<a class="headerlink" href="#meshes" title="Permanent link">#</a></h4>
+<p>The <code>Meshes</code> category holds buttons, snaps, studs, a belt, a chain, lacing, fringe and labels. <code>Append</code> puts one at the 3D cursor, in its own collection. The word on a label is a text object: select it and press <code>Tab</code> to type your own.</p>
+<p>To add your own: select the objects (their children come along), open the category in the panel and press <code>Store Object</code>. Type a name, then draw a rectangle in the 3D Viewport for the thumbnail and press <code>Enter</code>. The thumbnail shows only the stored objects. This is for basic objects; garments are stored with <code>Store preset</code>.</p>
+<p>The same objects are used by the <a href="finalize_stitches.html#stitches-generator">Stitches Generator</a> (<code>Custom Object</code> and <code>Array Deform</code>).</p>
+<p><img alt="Meshes of the library" src="img/gm_lib_meshes.jpg" /></p>
+<h4 id="fabric-materials">Fabric Materials<a class="headerlink" href="#fabric-materials" title="Permanent link">#</a></h4>
+<p><img alt="Some of Material Presets" src="img/some_gt_cloth_materials.jpg" /></p>
+<p>The library holds <strong>more than 100 fabric materials</strong> (free for all Garment Tool users).</p>
+<video style="width:100%" controls src="../video/material_presets.mp4" type="video/mp4">Material Presets</video>
+<p><em>First we use Blender Asset Browser to add material to the mesh, then we use Garment Tool Library to replace active material on active mesh.</em></p>
+<video style="width: 50%; display: block; margin: 0 auto;" controls src="../video/mat_lib.mp4" type="video/mp4">
+  Material Presets
+</video>
+
+<h5 id="loading-materials">Loading materials<a class="headerlink" href="#loading-materials" title="Permanent link">#</a></h5>
+<p>The Materials can be added to your mesh in two ways:</p>
+<ul>
+<li>Click on 'Append' button from Garment Tool Library panel - this will replace active material on active object - all other instances of this material will be replaced too!</li>
+<li>By dragging and dropping material from Blender's built-in Asset Browser - this will add new material to the mesh (but all other instances of this material won't be affected).</li>
+</ul>
+<h5 id="usage">Usage<a class="headerlink" href="#usage" title="Permanent link">#</a></h5>
+<p>The Garment Tool material setup is quite simple - one <strong>diffuse texture is used for color roughness and bump</strong> (usually bump is done with Detail Texture though).<br>
+<strong>Curvature map attribute</strong> is used, in Overlay mode, on top of diffuse to add some depth to the material. Curvature Generator can be loaded using:</p>
+<ul>
+<li>'Garment Tool' tab &gt; 'Surface Finish' panel &gt; 'Mesh Detail' &gt; <strong>Curvature</strong> button.</li>
+</ul>
+<video style="width:100%" controls src="../video/curvature_mod.mp4" type="video/mp4">Material Presets</video>
+<p><em>Without <code>Curvature Generator</code> modifier the imported denim material looks flat</em></p>
+<video style="width:100%" controls src="../video/depth_section.mp4" type="video/mp4">Material Presets</video>
+<p><em><code>Depth Texture</code> is used for bump effect. It is also overlaid on top of Curvature, to break curvature smooth transition look</em></p>
+<video style="width:100%" controls src="../video/detail_section.mp4" type="video/mp4">Material Presets</video>
+<p><em><code>Detail Texture</code> - tillable texture overlaid on top of diffuse texture, to add tiny fabric detail to the material look. In Garment Tool it can be used to replace depth texture Bump map effect. Default detail texture is already included inside 'FabricShader' node, but it can be overridden with 'Use Custom Detail Texture' checkbox</em></p>
+<h5 id="license">License<a class="headerlink" href="#license" title="Permanent link">#</a></h5>
+<p>License - <a href="https://cartographyassets.com/license/">CAL-NA-NRB</a>. Basically you can do everything with the assets:</p>
+<ul>
+<li>commercial use of base asset and modifications,</li>
+<li>no requirement to credit the author,</li>
+<li>reselling of modifications,</li>
+<li>modifications are allowed, and can be shared</li>
+</ul>
+<p>The only thing you can't do is to resell the assets as they are. <strong>Reselling base items is not allowed</strong></p>
+<p>Except the Denim texture - I grabbed it form internet with CC0 license, so it is free to use for any purpose.</p>
+<h4 id="managing-categories-and-presets">Managing categories and presets<a class="headerlink" href="#managing-categories-and-presets" title="Permanent link">#</a></h4>
+<ul>
+<li><strong>[☰] Categories menu</strong> - add, delete or rename a category (folder). To rename or delete, first tick the folder with the button left of its name.</li>
+<li><strong>[☰] Presets menu</strong> - store, open, rename or delete the preset that is shown. Open, rename and delete are for <code>.blend</code> presets only.</li>
+<li><strong>Same Node Group</strong> - when an appended file brings a node group that your file already has, a popup asks which one to keep. If you ticked <code>Remember My Choice</code>, this row shows your answer and lets you change it.</li>
+</ul>
+              
+            </div>
+          </div><footer>
+    <div class="rst-footer-buttons" role="navigation" aria-label="Footer Navigation">
+        <a href="solvers.html" class="btn btn-neutral float-left" title="Cloth Solvers"><span class="icon icon-circle-arrow-left"></span> Previous</a>
+        <a href="finalize_stitches.html" class="btn btn-neutral float-right" title="Surface Finish">Next <span class="icon icon-circle-arrow-right"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <!-- Copyright etc -->
+  </div>
+
+  Built with <a href="https://www.mkdocs.org/">MkDocs</a> using a <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a> provided by <a href="https://readthedocs.org">Read the Docs</a>.
+</footer>
+          
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+
+  <div class="rst-versions" role="note" aria-label="Versions">
+  <span class="rst-current-version" data-toggle="rst-current-version">
+    
+    
+      <span><a href="solvers.html" style="color: #fcfcfc">&laquo; Previous</a></span>
+    
+    
+      <span><a href="finalize_stitches.html" style="color: #fcfcfc">Next &raquo;</a></span>
+    
+  </span>
+</div>
+    <script src="js/jquery-3.6.0.min.js"></script>
+    <script>var base_url = ".";</script>
+    <script src="js/theme_extra.js"></script>
+    <script src="js/theme.js"></script>
+      <script src="search/main.js"></script>
+    <script>
+        jQuery(function () {
+            SphinxRtdTheme.Navigation.enable(true);
+        });
+    </script>
+
+</body>
+</html>

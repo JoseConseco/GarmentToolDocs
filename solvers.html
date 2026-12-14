@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <link rel="shortcut icon" href="img/favicon.ico" />
+    <title>Cloth Solvers - Garment Tool Documentation</title>
+    <link rel="stylesheet" href="css/theme.css" />
+    <link rel="stylesheet" href="css/theme_extra.css" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" />
+        <link href="extra.css" rel="stylesheet" />
+    
+      <script>
+        // Current page data
+        var mkdocs_page_name = "Cloth Solvers";
+        var mkdocs_page_input_path = "solvers.md";
+        var mkdocs_page_url = null;
+      </script>
+    
+    <!--[if lt IE 9]>
+      <script src="js/html5shiv.min.js"></script>
+    <![endif]-->
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+      <script>hljs.highlightAll();</script> 
+</head>
+
+<body class="wy-body-for-nav" role="document">
+
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side stickynav">
+    <div class="wy-side-scroll">
+      <div class="wy-side-nav-search">
+          <a href="index.html" class="icon icon-home"> Garment Tool Documentation
+        </a><div role="search">
+  <form id ="rtd-search-form" class="wy-form" action="./search.html" method="get">
+      <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" title="Type search term here" />
+  </form>
+</div>
+      </div>
+
+      <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="index.html">Home</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="quick_guide.html">Quick Start</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="garment_panel.html">Main Panel</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="pattern_modeling.html">Pattern Modeling</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="pattern_tools.html">Pattern Tools</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="pattern_placement.html">Pattern Placement</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="measurements.html">Measurements</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="material_physics.html">Cloth Material Physics</a>
+                </li>
+              </ul>
+              <ul class="current">
+                <li class="toctree-l1 current"><a class="reference internal current" href="#">Cloth Solvers</a>
+    <ul class="current">
+    <li class="toctree-l2"><a class="reference internal" href="#pulling-the-cloth">Pulling the cloth</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#collision-with-the-body">Collision with the body</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#blender-cloth">Blender Cloth</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#geometry-nodes-cloth">Geometry Nodes Cloth</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#style3d">Style3D</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#installing">Installing</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#cloth-preset-values">Cloth preset values</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#solver-parameters">Solver Parameters</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#live-simulation">Live Simulation</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#layers">Layers</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#pins">Pins</a>
+    </li>
+        </ul>
+    </li>
+    </ul>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="garments_library.html">Library</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="finalize_stitches.html">Surface Finish</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="bind_project.html">Bind Project Tool</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="faq.html">FAQ</a>
+                </li>
+              </ul>
+      </div>
+    </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap">
+      <nav class="wy-nav-top" role="navigation" aria-label="Mobile navigation menu">
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="index.html">Garment Tool Documentation</a>
+        
+      </nav>
+      <div class="wy-nav-content">
+        <div class="rst-content"><div role="navigation" aria-label="breadcrumbs navigation">
+  <ul class="wy-breadcrumbs">
+    <li><a href="index.html" class="icon icon-home" aria-label="Docs"></a></li>
+      <li class="breadcrumb-item active">Cloth Solvers</li>
+    <li class="wy-breadcrumbs-aside">
+    </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+            <div class="section" itemprop="articleBody">
+              
+                <h3 id="cloth-solvers">Cloth Solvers<a class="headerlink" href="#cloth-solvers" title="Permanent link">#</a></h3>
+<p><code>Generate Mesh</code> turns the patterns into one cloth mesh with stitch edges. Three solvers can simulate it. Choose one with the <code>Solver</code> drop-down of the main panel. The mesh, the sewings and the cloth presets are the same for all of them, so you can switch at any time.</p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Blender Cloth</th>
+<th>Geometry Nodes Cloth</th>
+<th>Style3D</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Runs in</td>
+<td>Blender (<code>Cloth</code> modifier)</td>
+<td>Blender 5.2 (geometry nodes)</td>
+<td>its own process, on an NVIDIA GPU</td>
+</tr>
+<tr>
+<td>Speed</td>
+<td>slow on dense meshes</td>
+<td>fast</td>
+<td>fast, real time</td>
+</tr>
+<tr>
+<td>Self collision</td>
+<td>yes</td>
+<td>no</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>Pull the cloth</td>
+<td>yes</td>
+<td>yes</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>How it runs</td>
+<td>timeline playback</td>
+<td>timeline playback</td>
+<td><code>Live Simulation</code> or <code>Bake</code></td>
+</tr>
+<tr>
+<td>Needs a download</td>
+<td>no</td>
+<td>no</td>
+<td>yes, once</td>
+</tr>
+<tr>
+<td>Result quality</td>
+<td>good</td>
+<td>medium: the cloth looks springy, a bit like rubber</td>
+<td>good, closest to real fabric</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>A cloth preset holds the values of all three solvers. Each solver reads its own values, so nothing is lost when you switch. See <a href="material_physics.html">Cloth Material Physics</a>.</li>
+<li>Settings that are not part of a preset (quality, collision distance...) are in the <code>Solver Parameters</code> panel. It shows the settings of the active solver.</li>
+<li>The gentle start of a simulation (gravity, sewing, shrink grow over the first frames) is the same for all solvers: see <a href="garment_panel.html#cold-start-setup">Cold Start Setup</a>.</li>
+</ul>
+<!-- TODO video: the same garment with the three solvers, side by side -->
+<blockquote>
+<p><strong>Coming</strong> - a short video of the same garment simulated by each solver.</p>
+</blockquote>
+<h4 id="pulling-the-cloth">Pulling the cloth<a class="headerlink" href="#pulling-the-cloth" title="Permanent link">#</a></h4>
+<p>Select the garment mesh, start the tool in the <code>Cloth interaction</code> panel and drag the cloth with <code>LMB</code>.</p>
+<table>
+<thead>
+<tr>
+<th>Solver</th>
+<th>Button</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Blender Cloth</td>
+<td><code>Pull Cloth</code> (the vertex under the mouse is pinned to it)</td>
+</tr>
+<tr>
+<td>Geometry Nodes Cloth</td>
+<td><code>Pull Cloth</code></td>
+</tr>
+<tr>
+<td>Style3D</td>
+<td><code>Live Simulation</code></td>
+</tr>
+</tbody>
+</table>
+<p>With the Geometry Nodes cloth and Style3D the pulled point stays outside of the body. The first <code>Pull Cloth</code> with the Blender cloth adds three helper modifiers in front of the cloth and restarts the simulation once; the simulation plays while you pull.</p>
+<video style="width:100%;max-width:700px;display:block;margin:auto" controls loop muted src="./video/qs_style3d.mp4" type="video/mp4"></video>
+<p><em>Pulling the cloth in a Style3D live simulation (4 times faster than real time)</em></p>
+<h4 id="collision-with-the-body">Collision with the body<a class="headerlink" href="#collision-with-the-body" title="Permanent link">#</a></h4>
+<p>The cloth needs to know which objects to collide with. The simplest setup works for all three solvers: select the character body and add a <strong>Collision</strong> modifier (Physics tab &gt; Collision). Then:</p>
+<table>
+<thead>
+<tr>
+<th>Solver</th>
+<th>What it collides with</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Blender Cloth</td>
+<td>Objects with a Collision modifier (or the collision collection set in the cloth settings, if you use one). Turn on <code>Collisions</code> in the cloth settings of the garment mesh too.</td>
+</tr>
+<tr>
+<td>Geometry Nodes Cloth</td>
+<td>The meshes in the <code>&lt;garment&gt;_Colliders</code> collection. <code>Add Colliders</code> in the <code>Solver Parameters</code> panel links the selected meshes there and gives them the <code>GT Collider</code> modifier. Scene meshes that already have a Collision modifier are added when you switch to this solver.</td>
+</tr>
+<tr>
+<td>Style3D</td>
+<td>Every mesh in the scene with a Collision modifier. With <code>Static Colliders</code> off, a bake follows their animation.</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>Distance and friction against the body come from different places in each solver:</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Distance between cloth and body</th>
+<th>Friction against the body</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Blender Cloth</td>
+<td><code>Collision Distance</code> of the Cloth modifier <strong>plus</strong> <code>Thickness Outer</code> of the body's Collision modifier</td>
+<td><code>Friction</code> of the body's Collision modifier (Softbody &amp; Cloth). The <code>Friction</code> of the Cloth modifier is only for self collision</td>
+</tr>
+<tr>
+<td>Geometry Nodes Cloth</td>
+<td><code>Collision Radius</code> (<code>Solver Parameters</code> panel)</td>
+<td><code>Friction</code> (<code>Solver Parameters</code> panel), one value for all</td>
+</tr>
+<tr>
+<td>Style3D</td>
+<td><code>Collision Offset</code> (<code>Solver Parameters</code> panel, per garment). Each <a href="#layers">layer</a> adds its <code>Layer Gap</code></td>
+<td><code>Body Friction</code> (<code>Solver Parameters</code> panel, per garment), mixed with the <code>Friction</code> of the cloth preset</td>
+</tr>
+</tbody>
+</table>
+<p>Style3D does not read the Collision modifier of the body for these two values: set them in the <code>Solver Parameters</code> panel. The body only has to be a mesh with a Collision modifier. <code>Body Friction</code> is a coefficient: 0 lets the cloth slide, 1 grips it (default 1). It is mixed with the preset friction as the square root of the product, so a preset friction of 0.3 on a body of 1 acts like 0.55.
+* The same objects keep your mouse pointer outside the body when you pull the cloth.
+* Do not give the garment mesh itself a Collision modifier.</p>
+<h4 id="blender-cloth">Blender Cloth<a class="headerlink" href="#blender-cloth" title="Permanent link">#</a></h4>
+<p>The built-in <code>Cloth</code> modifier. It is the slowest of the three, but it needs nothing extra and has self collision. Start it with <code>Cold Start Setup</code> and play the timeline.</p>
+<video style="width:100%;max-width:865px;display:block;margin:auto" controls loop muted src="./video/blender_native_solver_result.mp4" type="video/mp4"></video>
+<p><em>Simulated at reduced resolution to 88 to make the simulation faster, but it was still the slowest. However folds look convincing and they respond nicely to the stiffness adjustments</em></p>
+<h4 id="geometry-nodes-cloth">Geometry Nodes Cloth<a class="headerlink" href="#geometry-nodes-cloth" title="Permanent link">#</a></h4>
+<p>The geometry nodes cloth solver of Blender 5.2.</p>
+<video style="width:100%;max-width:865px;display:block;margin:auto" controls loop muted src="./video/geo_nodes_solver_result.mp4" type="video/mp4"></video>
+<p><em>Simulated at resolution of 133. Even with high stiffness it always tends to look like rubber...</em></p>
+<ul>
+<li>Faster than the Blender cloth, but the result looks less like fabric.</li>
+<li>No self collision.</li>
+<li>The cloth can be pulled with the mouse (<code>Pull Cloth</code>).</li>
+<li>Collision objects are the objects with a Collision modifier. <code>Add Colliders</code> in the <code>Solver Parameters</code> panel prepares them.</li>
+<li>Blender still develops this solver, so expect changes.</li>
+</ul>
+<h4 id="style3d">Style3D<a class="headerlink" href="#style3d" title="Permanent link">#</a></h4>
+<p>A cloth solver that runs on the graphics card (<a href="https://github.com/newton-physics/newton">Newton</a> and NVIDIA Warp). It is fast and gives the most fabric-like folds.</p>
+<video style="width:100%;max-width:865px;display:block;margin:auto" controls loop muted src="./video/style_3d_solver_result.mp4" type="video/mp4"></video>
+<p><em>Simulated at resolution of 133. Fastest and gives convincing fabric folds</em></p>
+<ul>
+<li>It needs an <strong>NVIDIA</strong> graphics card. Without one it works on the processor, about 30 times slower. On an Intel Mac it is not available.</li>
+<li>It must be downloaded once: about <strong>600 MB</strong> on disk, an internet connection is needed.</li>
+</ul>
+<h5 id="installing">Installing<a class="headerlink" href="#installing" title="Permanent link">#</a></h5>
+<p>Set the solver to <code>Style3D</code> and press <code>Install Style3D Solver</code> in the <code>Solver Parameters</code> panel. The panel shows the progress. <code>Esc</code> cancels.</p>
+<p>The solver is installed into its own folder (a Python environment), separate from Blender, so it cannot break your Blender. To see the folder, remove the solver or use your own Python environment, open <code>Edit &gt; Preferences &gt; Add-ons &gt; Garment Tool</code>, tab <code>Solvers</code>.</p>
+<h5 id="cloth-preset-values">Cloth preset values<a class="headerlink" href="#cloth-preset-values" title="Permanent link">#</a></h5>
+<ul>
+<li><strong>Stretch stiffness</strong>, <strong>Shear stiffness</strong>, <strong>Bend stiffness</strong></li>
+<li><strong>Shrink</strong> (percent)</li>
+<li><strong>Bend Angle</strong> (degrees) - a crease on an inner line, a curve on a whole pattern</li>
+<li><strong>Puff</strong> - pressure from the inside, for puffy jackets</li>
+<li><strong>Density</strong> and <strong>Friction</strong></li>
+<li><strong>Stitch Stiffness</strong> - one value for the whole garment, taken from the default preset</li>
+<li><strong>Anisotropic</strong> - only Style3D has this. Real fabric stretches and bends differently along its threads. Switch it on to get separate Stretch and Bend values along the X axis of the pattern (weft), along its Y axis (warp) and at 45 degrees (bias). Use it for knits, denim or garments cut on the bias. Rotate the pattern object to rotate the grain.</li>
+</ul>
+<h5 id="solver-parameters">Solver Parameters<a class="headerlink" href="#solver-parameters" title="Permanent link">#</a></h5>
+<ul>
+<li><strong>Substeps, Iterations, Linear Iterations</strong> - accuracy against speed. The defaults (4, 3, 10) are fine for most garments.</li>
+<li><strong>Damping</strong> - stretch damping of the cloth.</li>
+<li><strong>Collision Offset</strong> - the distance between the cloth and the body (per garment, default 0.3 cm). Increase it if the body shows through the cloth.</li>
+<li><strong>Body Friction</strong> - how much the body grips the cloth (default 1). Lower it if the cloth does not slide into place, raise it if it slips down the body.</li>
+<li><strong>Layer Gap</strong> - how much further from the body each <a href="#layers">layer</a> sits (default 0.5 cm).</li>
+<li><strong>Self Collision Radius</strong> - the distance between cloth layers. Keep it below about 1 mm.</li>
+<li><strong>Contact Stiffness</strong> - how hard the body pushes the cloth away.</li>
+<li><strong>Static Colliders</strong> - on: the body stays where it is. Off: a bake follows the animation of the body (slower).</li>
+</ul>
+<h5 id="live-simulation">Live Simulation<a class="headerlink" href="#live-simulation" title="Permanent link">#</a></h5>
+<p>The other solvers run when you play the Blender timeline. Style3D has its own button: <code>Live Simulation</code> starts at once and runs until you stop it. You can orbit the view and change presets and settings while the cloth moves.</p>
+<ul>
+<li>The animation playback key (<code>Space</code>, or <code>Shift</code> + <code>Space</code>) or the pause button - pause and resume.</li>
+<li><code>P</code> - push higher <a href="#layers">layers</a> out of the cloth under them.</li>
+<li><code>Enter</code> - stop and keep the pose of the cloth.</li>
+<li><code>Esc</code> - stop and put the cloth back as it was.</li>
+<li><code>Bake</code> simulates the timeline range instead, for a result that plays back with the animation.</li>
+</ul>
+<h5 id="layers">Layers<a class="headerlink" href="#layers" title="Permanent link">#</a></h5>
+<p>A belt, a strap or a jacket should stay outside the cloth under it. Give its pattern a higher number in the <code>Pattern Layers</code> panel: 0 is next to the body, 1 lies over it, and so on.</p>
+<ul>
+<li>Every layer keeps its cloth <code>Layer Gap</code> further from the body.</li>
+<li>In a live simulation, press <code>P</code>: the parts of a higher layer that are under a lower one are pushed out. The push is repeated a few times (<code>Push Repeats</code>), which is usually enough to free the piece.</li>
+<li><code>Push Reach</code> is how deep under the other cloth a vertex may be and still be pushed, <code>Push Offset</code> how far outside it ends up. Keep the offset small (a few millimetres).</li>
+</ul>
+<video style="width:100%;max-width:640px;display:block;margin:auto" controls loop muted src="./video/s3d_layers.mp4" type="video/mp4"></video>
+<p><em>The strap (layer 1) starts through the shoulder of the shirt (layer 0). <code>P</code> pushes it out</em></p>
+<p>With the Blender cloth there is no live mode: press <code>Push Layers Out</code> (first button of the <code>Pattern Layers</code> panel), while the simulation plays or is paused. The add-on saves the paused pose to the shape key <code>Stored Sim</code>, pushes the higher layers out of the cloth under them, and sets the simulation up to run from there (the timeline goes to the first frame). Press play to run it. Turn on <strong>Self Collisions</strong> in the cloth settings (Physics &gt; Cloth &gt; Collisions), or the strap can sink back through the shirt. The Geometry Nodes cloth has no collision between cloth pieces, so it has no layers.</p>
+<p>Press <code>P</code> early. A piece that has been threaded through the other cloth for a long time may not come out; then fix it by hand, see the <a href="faq.html#cloth-pieces-go-through-each-other-style3d">FAQ</a>.</p>
+<h5 id="pins">Pins<a class="headerlink" href="#pins" title="Permanent link">#</a></h5>
+<p><code>Add Pins</code> (main panel, shown when the garment has a mesh) pins the simulated cloth, also while a live simulation runs.</p>
+<ul>
+<li>Press on the cloth, drag, release on another point of the cloth: the two points are held together.</li>
+<li>Hold <code>Shift</code> or <code>Ctrl</code> at the release: the point is held on the body under the mouse.</li>
+</ul>
+<p>The stitch edges of the garment mesh are sewn by Style3D too, like the sewing springs of the Blender cloth.</p>
+              
+            </div>
+          </div><footer>
+    <div class="rst-footer-buttons" role="navigation" aria-label="Footer Navigation">
+        <a href="material_physics.html" class="btn btn-neutral float-left" title="Cloth Material Physics"><span class="icon icon-circle-arrow-left"></span> Previous</a>
+        <a href="garments_library.html" class="btn btn-neutral float-right" title="Library">Next <span class="icon icon-circle-arrow-right"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <!-- Copyright etc -->
+  </div>
+
+  Built with <a href="https://www.mkdocs.org/">MkDocs</a> using a <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a> provided by <a href="https://readthedocs.org">Read the Docs</a>.
+</footer>
+          
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+
+  <div class="rst-versions" role="note" aria-label="Versions">
+  <span class="rst-current-version" data-toggle="rst-current-version">
+    
+    
+      <span><a href="material_physics.html" style="color: #fcfcfc">&laquo; Previous</a></span>
+    
+    
+      <span><a href="garments_library.html" style="color: #fcfcfc">Next &raquo;</a></span>
+    
+  </span>
+</div>
+    <script src="js/jquery-3.6.0.min.js"></script>
+    <script>var base_url = ".";</script>
+    <script src="js/theme_extra.js"></script>
+    <script src="js/theme.js"></script>
+      <script src="search/main.js"></script>
+    <script>
+        jQuery(function () {
+            SphinxRtdTheme.Navigation.enable(true);
+        });
+    </script>
+
+</body>
+</html>

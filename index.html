@@ -31,7 +31,7 @@
     <nav data-toggle="wy-nav-shift" class="wy-nav-side stickynav">
     <div class="wy-side-scroll">
       <div class="wy-side-nav-search">
-          <a href="." class="icon icon-home"> Garment Tool Documentation
+          <a href="index.html" class="icon icon-home"> Garment Tool Documentation
         </a><div role="search">
   <form id ="rtd-search-form" class="wy-form" action="./search.html" method="get">
       <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" title="Type search term here" />
@@ -51,53 +51,59 @@
     </li>
     <li class="toctree-l2"><a class="reference internal" href="#installation">Installation</a>
     </li>
+    <li class="toctree-l2"><a class="reference internal" href="#preferences">Preferences</a>
+    </li>
     <li class="toctree-l2"><a class="reference internal" href="#updating">Updating</a>
     </li>
     </ul>
                 </li>
               </ul>
               <ul>
-                <li class="toctree-l1"><a class="reference internal" href="quick_guide/">Quick Start</a>
+                <li class="toctree-l1"><a class="reference internal" href="quick_guide.html">Quick Start</a>
                 </li>
               </ul>
               <ul>
-                <li class="toctree-l1"><a class="reference internal" href="garment_panel/">Main Panel</a>
+                <li class="toctree-l1"><a class="reference internal" href="garment_panel.html">Main Panel</a>
                 </li>
               </ul>
               <ul>
-                <li class="toctree-l1"><a class="reference internal" href="pattern_tools/">Pattern Tools</a>
+                <li class="toctree-l1"><a class="reference internal" href="pattern_modeling.html">Pattern Modeling</a>
                 </li>
               </ul>
               <ul>
-                <li class="toctree-l1"><a class="reference internal" href="material_physics/">Cloth Material Physics</a>
+                <li class="toctree-l1"><a class="reference internal" href="pattern_tools.html">Pattern Tools</a>
                 </li>
               </ul>
               <ul>
-                <li class="toctree-l1"><a class="reference internal" href="garments_library/">Garments Library</a>
+                <li class="toctree-l1"><a class="reference internal" href="pattern_placement.html">Pattern Placement</a>
                 </li>
               </ul>
               <ul>
-                <li class="toctree-l1"><a class="reference internal" href="finalize_stitches/">Finalize/Stitches</a>
+                <li class="toctree-l1"><a class="reference internal" href="measurements.html">Measurements</a>
                 </li>
               </ul>
               <ul>
-                <li class="toctree-l1"><a class="reference internal" href="materials_library/">Materials Library</a>
+                <li class="toctree-l1"><a class="reference internal" href="material_physics.html">Cloth Material Physics</a>
                 </li>
               </ul>
               <ul>
-                <li class="toctree-l1"><a class="reference internal" href="cloth_interaction/">Cloth Interaction</a>
+                <li class="toctree-l1"><a class="reference internal" href="solvers.html">Cloth Solvers</a>
                 </li>
               </ul>
               <ul>
-                <li class="toctree-l1"><a class="reference internal" href="curve_modeling/">Curve modeling helpers</a>
+                <li class="toctree-l1"><a class="reference internal" href="garments_library.html">Library</a>
                 </li>
               </ul>
               <ul>
-                <li class="toctree-l1"><a class="reference internal" href="bind_project/">Bind Project Tool</a>
+                <li class="toctree-l1"><a class="reference internal" href="finalize_stitches.html">Surface Finish</a>
                 </li>
               </ul>
               <ul>
-                <li class="toctree-l1"><a class="reference internal" href="faq/">FAQ</a>
+                <li class="toctree-l1"><a class="reference internal" href="bind_project.html">Bind Project Tool</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="faq.html">FAQ</a>
                 </li>
               </ul>
       </div>
@@ -107,13 +113,13 @@
     <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap">
       <nav class="wy-nav-top" role="navigation" aria-label="Mobile navigation menu">
           <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
-          <a href=".">Garment Tool Documentation</a>
+          <a href="index.html">Garment Tool Documentation</a>
         
       </nav>
       <div class="wy-nav-content">
         <div class="rst-content"><div role="navigation" aria-label="breadcrumbs navigation">
   <ul class="wy-breadcrumbs">
-    <li><a href="." class="icon icon-home" aria-label="Docs"></a></li>
+    <li><a href="index.html" class="icon icon-home" aria-label="Docs"></a></li>
       <li class="breadcrumb-item active">Home</li>
     <li class="wy-breadcrumbs-aside">
     </li>
@@ -127,7 +133,7 @@
 <p><img alt="GM UI" src="img/new_bann_front.jpg" /></p>
 <p>The <a href="https://gumroad.com/l/GarmentTool"><strong>Garment Tool</strong></a> is a handy add-on for Blender that makes it easy to create simulated clothes.</p>
 <p>Basically, you start with some simple 2D curves that represent sewing patterns, then stitch them together. Addon turns these shapes into a mesh, which is what Blender uses to simulate the cloth.</p>
-<p>Supported Blender versions: Blender 3.6+ and 4.x.</p>
+<p>Supported Blender version: Blender 5.2 and newer.</p>
 <p>For support use <a href="https://discord.gg/cxZDbqH">Gament Tool Discord channel</a></p>
 <p>Garment Tool panel location:</br></p>
 <ul>
@@ -137,27 +143,30 @@
 <p><img alt="GM UI" src="img/mat_demo_img.jpg" /></p>
 <h3 id="features">Features<a class="headerlink" href="#features" title="Permanent link">#</a></h3>
 <ul>
-<li>sewing patterns <a href="pattern_tools/">modeling tools</a>: symmetrize, split, flip, duplicate, stitch, connect, separate, join</li>
-<li>define <a href="./garment_panel/#edit-sewings">stitching between</a> patterns, directly in 3d viewport, visualize mismatched sewn segments lengths,</li>
+<li><a href="pattern_modeling.html">Pattern Modeling</a> tool: draw and edit patterns in Object Mode - move, bend, bevel, offset, darts, knife, slash and spread, mirror editing</li>
+<li>sewing patterns <a href="pattern_tools.html">tools</a>: symmetrize, split, flip, duplicate, stitch, connect, separate, join</li>
+<li>three <a href="solvers.html">cloth solvers</a>: Blender Cloth, Geometry Nodes Cloth and Style3D (GPU, live simulation)</li>
+<li><a href="measurements.html">measurements</a> of the body and of the patterns</li>
+<li>define <a href="garment_panel.html#edit-sewings">stitching between</a> patterns, directly in 3d viewport, visualize mismatched sewn segments lengths,</li>
 <li>generate evenly triangulated mesh with adjustable resolution,</li>
 <li>easy, per sewing pattern, cloth physics material assignment,</li>
 <li>automated vertex groups generation,</li>
 <li>custom bend tool for wrapping e.g. sleeves around character arms,</li>
 <li>Support for cutting holes inside sewing patterns (since 1.0.6)</li>
-<li>Pin tool for generating custom stitches (useful for buttons)</li>
-<li>Pocket tool for projecting stitches from source patterns to target pattern</li>
-<li><a href="bind_project/">Bind Tool</a> -&gt; easy way of projecting 3d mesh, on surface of simulated cloth (useful for making attachments, bags, pockets, etc.)</li>
-<li><a href="garments_library/">Garment library</a> - store and load your creations</li>
-<li>saving baked simulation <a href="garment_panel/#save-to-shape-key">into shape-key</a></li>
+<li><a href="pattern_tools.html#pins">Pins</a> for custom stitches (useful for buttons)</li>
+<li>inner sewing lines, and projecting a pattern onto another one (pockets, patches)</li>
+<li><a href="bind_project.html">Bind Tool</a> -&gt; easy way of projecting 3d mesh, on surface of simulated cloth (useful for making attachments, bags, pockets, etc.)</li>
+<li><a href="garments_library.html">Library</a> - store and load your creations</li>
+<li>saving baked simulation <a href="garment_panel.html#save-to-shape-keys">into shape-key</a></li>
 </ul>
 <h3 id="videos">Videos<a class="headerlink" href="#videos" title="Permanent link">#</a></h3>
 <ul>
-<li><a href="https://youtu.be/QbkeXbZI8gY">Latest Video</a> showing new procedural Materials and Stitches features in Garment Tool 2.1</li>
+<li><a href="https://youtu.be/O0dIqdnIPlw">Latest Video</a> showing new procedural Garment Tool 3.0</li>
 <li><a href="https://youtu.be/lmJpfygxt4U?si=_5MTdRAUveGgnmwc">Video</a> showing new cloth physics presets</li>
 </ul>
 <h3 id="limitations">Limitations<a class="headerlink" href="#limitations" title="Permanent link">#</a></h3>
 <ul>
-<li><strike>No interaction with simulated cloth in Blender</strike> Support for <a href="cloth_interaction/">cloth interaction</a> added in version 1.1.0</li>
+<li><strike>No interaction with simulated cloth in Blender</strike> Support for <a href="solvers.html#pulling-the-cloth">cloth interaction</a> added in version 1.1.0</li>
 <li><strike>Rarely but it happens that triangulation fails to find solution for given sewing pattern.</strike> Usually increasing triangulation resolution parameters fixes that.</li>
 <li><strike>There is now way to cut holes or add sewing cuts inside pattern.</strike> Support for cutting holes added since version 1.0.6</li>
 </ul>
@@ -166,6 +175,15 @@
 <strong>Edit → User Preferences → Add-ons</strong> tab, press '<strong>Install</strong>' button, in bottom bar.<br/>
 Remember to press <strong>'Save Preferences'</strong>, so that addon stays enabled after restarting blender.<br/>
 When you are updating addon, usually it is good to remove old version by using 'Remove' button (visible on image above), before installing new version.</p>
+<h3 id="preferences">Preferences<a class="headerlink" href="#preferences" title="Permanent link">#</a></h3>
+<p><code>Edit &gt; Preferences &gt; Add-ons &gt; Garment Tool</code> has these tabs:</p>
+<ul>
+<li><strong>Update</strong> - check for a new version.</li>
+<li><strong>Properties</strong> - the number of decimals of the shown lengths, <code>Active Garment Follows Selection</code>, and the entries of the Favorites menu (<code>Shift</code> + <code>Q</code> in the Pattern Modeling tool).</li>
+<li><strong>UI Settings</strong> - the colors and sizes of everything the add-on draws in the viewport (points, lines, pins, measurements, the help box). <code>Reset</code> brings the defaults back.</li>
+<li><strong>Solvers</strong> - the Style3D environment, see <a href="solvers.html#installing">Cloth Solvers</a>.</li>
+<li><strong>Library</strong> - the folders of the <a href="garments_library.html">Library</a>.</li>
+</ul>
 <h3 id="updating">Updating<a class="headerlink" href="#updating" title="Permanent link">#</a></h3>
 <p>The Garment Tool comes with a built-in auto updater that will automatically <strong>download and install the newest add-on release for you</strong>. To use auto updater go to:</p>
 <ul>
@@ -184,7 +202,7 @@ When you are updating addon, usually it is good to remove old version by using '
             </div>
           </div><footer>
     <div class="rst-footer-buttons" role="navigation" aria-label="Footer Navigation">
-        <a href="quick_guide/" class="btn btn-neutral float-right" title="Quick Start">Next <span class="icon icon-circle-arrow-right"></span></a>
+        <a href="quick_guide.html" class="btn btn-neutral float-right" title="Quick Start">Next <span class="icon icon-circle-arrow-right"></span></a>
     </div>
 
   <hr/>
@@ -208,7 +226,7 @@ When you are updating addon, usually it is good to remove old version by using '
     
     
     
-      <span><a href="quick_guide/" style="color: #fcfcfc">Next &raquo;</a></span>
+      <span><a href="quick_guide.html" style="color: #fcfcfc">Next &raquo;</a></span>
     
   </span>
 </div>
@@ -227,6 +245,6 @@ When you are updating addon, usually it is good to remove old version by using '
 </html>
 
 <!--
-MkDocs version : 1.6.0
-Build Date UTC : 2024-07-19 16:43:44.183290+00:00
+MkDocs version : 1.6.1
+Build Date UTC : 2026-12-14 18:44:35.747926+00:00
 -->

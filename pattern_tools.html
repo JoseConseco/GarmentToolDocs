@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <link rel="shortcut icon" href="img/favicon.ico" />
+    <title>Pattern Tools - Garment Tool Documentation</title>
+    <link rel="stylesheet" href="css/theme.css" />
+    <link rel="stylesheet" href="css/theme_extra.css" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" />
+        <link href="extra.css" rel="stylesheet" />
+    
+      <script>
+        // Current page data
+        var mkdocs_page_name = "Pattern Tools";
+        var mkdocs_page_input_path = "pattern_tools.md";
+        var mkdocs_page_url = null;
+      </script>
+    
+    <!--[if lt IE 9]>
+      <script src="js/html5shiv.min.js"></script>
+    <![endif]-->
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+      <script>hljs.highlightAll();</script> 
+</head>
+
+<body class="wy-body-for-nav" role="document">
+
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side stickynav">
+    <div class="wy-side-scroll">
+      <div class="wy-side-nav-search">
+          <a href="index.html" class="icon icon-home"> Garment Tool Documentation
+        </a><div role="search">
+  <form id ="rtd-search-form" class="wy-form" action="./search.html" method="get">
+      <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" title="Type search term here" />
+  </form>
+</div>
+      </div>
+
+      <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="index.html">Home</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="quick_guide.html">Quick Start</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="garment_panel.html">Main Panel</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="pattern_modeling.html">Pattern Modeling</a>
+                </li>
+              </ul>
+              <ul class="current">
+                <li class="toctree-l1 current"><a class="reference internal current" href="#">Pattern Tools</a>
+    <ul class="current">
+    <li class="toctree-l2"><a class="reference internal" href="#symmetrize">Symmetrize</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#flip">Flip</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#duplicate">Duplicate</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#duplicate-sewn">Duplicate Sewn</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#cut-in-half">Cut in Half</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#fill-unfill">Fill / Unfill</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#flatten-unflatten">Flatten / Unflatten</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#select">Select</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#points-and-segments">Points and Segments</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#subdivide-straighten">Subdivide, Straighten</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#connect">Connect</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#weld">Weld</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#bevel">Bevel</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#offset">Offset</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#extrude">Extrude</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#dart">Dart</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#duplicate-delete">Duplicate, Delete</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#handle-type">Handle Type</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#notches">Notches</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#sew-segments">Sew Segments</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#measure">Measure</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#cut-and-join">Cut and Join</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#knife">Knife</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#rip">Rip</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#slice-by-curve">Slice by Curve</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#bridge-pieces-fill-a-notch">Bridge Pieces, Fill a notch</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#slash-and-spread">Slash and Spread</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#separate-join-objects">Separate, Join Objects</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#inner-lines-and-pins">Inner Lines and Pins</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#pins">Pins</a>
+    </li>
+        </ul>
+    </li>
+    </ul>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="pattern_placement.html">Pattern Placement</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="measurements.html">Measurements</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="material_physics.html">Cloth Material Physics</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="solvers.html">Cloth Solvers</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="garments_library.html">Library</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="finalize_stitches.html">Surface Finish</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="bind_project.html">Bind Project Tool</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="faq.html">FAQ</a>
+                </li>
+              </ul>
+      </div>
+    </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap">
+      <nav class="wy-nav-top" role="navigation" aria-label="Mobile navigation menu">
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="index.html">Garment Tool Documentation</a>
+        
+      </nav>
+      <div class="wy-nav-content">
+        <div class="rst-content"><div role="navigation" aria-label="breadcrumbs navigation">
+  <ul class="wy-breadcrumbs">
+    <li><a href="index.html" class="icon icon-home" aria-label="Docs"></a></li>
+      <li class="breadcrumb-item active">Pattern Tools</li>
+    <li class="wy-breadcrumbs-aside">
+    </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+            <div class="section" itemprop="articleBody">
+              
+                <h3 id="pattern-tools">Pattern Tools<a class="headerlink" href="#pattern-tools" title="Permanent link">#</a></h3>
+<p>The <code>Pattern Tools</code> panel (sidebar <code>N</code> &gt; <code>Garment</code> tab) holds the tools for editing 2D sewing patterns. Sewings stay on the pattern while you edit it. This page describes every tool; the keys and the mouse editing (move, bend, snap) are on the <a href="pattern_modeling.html">Pattern Modeling</a> page.</p>
+<p>Most buttons work on the selection of the <a href="pattern_modeling.html">Pattern Modeling</a> tool, so turn that tool on first (the panel shows a <code>Use the Pattern Modeling Tool</code> button when it is off). The switches <code>Mirror</code>, <code>Auto Merge</code> and <code>Attach</code> at the top of the panel are described in <a href="pattern_modeling.html#mirror-auto-merge-attach">Mirror, Auto Merge, Attach</a>. Mirror also works for most of the tools below.</p>
+<p><img alt="Pattern Tools panel" src="img/pm_panel.jpg" /></p>
+<p>In the videos the pressed keys and mouse buttons are shown at the bottom.</p>
+<h4 id="symmetrize">Symmetrize<a class="headerlink" href="#symmetrize" title="Permanent link">#</a></h4>
+<p>Copies the right half of the pattern to the left half (like the mirror modifier on a mesh). Sewings are kept.</p>
+<p>An outline that touches the center line more than twice is handled arc by arc: every part of the outline between two touches that lies on the right side is mirrored into its own closed curve, so one outline can become several curves.</p>
+<video style="width:100%;max-width:920px;display:block;margin:auto" controls loop muted src="./video/pm_symmetrize.mp4" type="video/mp4"></video>
+<p><em>Two points are moved with Mirror off, then Symmetrize makes the pattern symmetric again</em></p>
+<h4 id="flip">Flip<a class="headerlink" href="#flip" title="Permanent link">#</a></h4>
+<p>Makes a linked, mirrored copy of the pattern on the other side of the body. If the copy already exists, it is moved to the new place.
+The side is read from the name, with the same rules as Blender's bone names: <code>Sleeve_left</code> / <code>Sleeve_right</code>, <code>Pants.L</code> / <code>Pants.R</code>, <code>arm_l</code> / <code>arm_r</code>.</p>
+<video style="width:100%;max-width:920px;display:block;margin:auto" controls loop muted src="./video/pm_flip.mp4" type="video/mp4"></video>
+<p><em>Flip makes the left sleeve. The right sleeve is moved, Flip again updates the left one</em></p>
+<h4 id="duplicate">Duplicate<a class="headerlink" href="#duplicate" title="Permanent link">#</a></h4>
+<p>Makes a clean copy of the selected pattern and adds it to the garment. With Mirror on, the <code>.L</code> / <code>.R</code> twin is copied too. <code>Shift</code> + <code>D</code> in the Pattern Modeling tool has the same entry (<code>Duplicate Object</code>).</p>
+<h4 id="duplicate-sewn">Duplicate Sewn<a class="headerlink" href="#duplicate-sewn" title="Permanent link">#</a></h4>
+<p>Duplicates the selected pattern and sews the copy to the original. The sewings are made only if the pattern is used in a garment.
+Option <code>Sewing source</code> (in the <code>Adjust Last Operation</code> panel, <code>F9</code>):</p>
+<ul>
+<li>SEWINGS - the copy gets the same sewings as the original</li>
+<li>OBJECT - the copy is sewn to the original</li>
+</ul>
+<video style="width:100%;max-width:920px;display:block;margin:auto" controls loop muted src="./video/pm_duplicate_sewn.mp4" type="video/mp4"></video>
+<p><em>The copy is moved forward, the sewings overlay shows that it is sewn to the original</em></p>
+<h4 id="cut-in-half">Cut in Half<a class="headerlink" href="#cut-in-half" title="Permanent link">#</a></h4>
+<p>Cuts the pattern in two parts along its center line (local X axis). The <code>Instance</code> option (<code>F9</code>) makes the removed half a linked mirrored copy.</p>
+<video style="width:100%;max-width:920px;display:block;margin:auto" controls loop muted src="./video/pm_cut_half.mp4" type="video/mp4"></video>
+<p><em>The two halves are sewn together along the cut</em></p>
+<h4 id="fill-unfill">Fill / Unfill<a class="headerlink" href="#fill-unfill" title="Permanent link">#</a></h4>
+<p>A filled pattern becomes cloth. An unfilled curve is only a line: use it as a 3D curve that a pattern edge is sewn to.</p>
+<video style="width:100%;max-width:920px;display:block;margin:auto" controls loop muted src="./video/pm_fill.mp4" type="video/mp4"></video>
+<p><em>Unfill leaves only the outline, Fill makes cloth of the area inside it again</em></p>
+<h4 id="flatten-unflatten">Flatten / Unflatten<a class="headerlink" href="#flatten-unflatten" title="Permanent link">#</a></h4>
+<p>The patterns stand around the body, which is awkward to draw on. <strong>Flatten</strong> lays all patterns of the active garment flat, side by side, in the front view. They are locked to that plane: you can move them and turn them, but not tilt them. <strong>Unflatten</strong> puts them back around the body. The flat arrangement is remembered for the next Flatten.</p>
+<h4 id="select">Select<a class="headerlink" href="#select" title="Permanent link">#</a></h4>
+<p>The select mode (Points, Segments, Island) and the buttons All, None, Invert, Linked and Handles. They do the same as the keys <code>1</code> <code>2</code> <code>3</code>, <code>A</code>, <code>Alt</code> + <code>A</code>, <code>Ctrl</code> + <code>I</code>, <code>Ctrl</code> + <code>L</code> and <code>V</code>.</p>
+<ul>
+<li><strong>Similar</strong> (<code>Shift</code> + <code>G</code>) - adds the segments that are like the selected ones: same length, same material, sewn to the same pattern, or on the same kind of curve (outline, hole, inner curve).</li>
+<li><strong>Hide</strong> - <code>H</code> hides the selected inner curves, <code>Shift</code> + <code>H</code> the unselected ones, <code>Alt</code> + <code>H</code> shows all again. Useful in a dense quilt. Hidden curves cannot be selected, but they are still part of the garment. With <code>Mirror</code> on, the mirror image is hidden too.</li>
+</ul>
+<h4 id="points-and-segments">Points and Segments<a class="headerlink" href="#points-and-segments" title="Permanent link">#</a></h4>
+<h5 id="subdivide-straighten">Subdivide, Straighten<a class="headerlink" href="#subdivide-straighten" title="Permanent link">#</a></h5>
+<ul>
+<li><strong>Subdivide</strong> - adds a point in the middle of every selected segment. Sewings on the segment are kept. With the option <code>At Sewings</code> the points are added where the sewings on the segment start and end.</li>
+<li><strong>Straighten</strong> - makes the selected segments straight. <code>X</code> does the same for one selected segment, or for the segment under the mouse when nothing is selected.</li>
+</ul>
+<h5 id="connect">Connect<a class="headerlink" href="#connect" title="Permanent link">#</a></h5>
+<p>Connects the two selected points (<code>J</code>): on a closed curve it is cut in two pieces, two different curves are joined into one. With <code>Mirror</code> on, the mirror image points are connected too.</p>
+<video style="width:100%;max-width:700px;display:block;margin:auto" controls loop muted src="./video/pm_connect.mp4" type="video/mp4"></video>
+
+<p><code>F</code> connects too: two selected end points of open lines become one line (or one closed curve), and points of the outline become a new inner line. See also <a href="#bridge-pieces-fill-a-notch">Bridge Pieces</a>.</p>
+<h5 id="weld">Weld<a class="headerlink" href="#weld" title="Permanent link">#</a></h5>
+<p>Moves two selected points together and merges them.</p>
+<video style="width:100%;max-width:920px;display:block;margin:auto" controls loop muted src="./video/pm_weld.mp4" type="video/mp4"></video>
+
+<h5 id="bevel">Bevel<a class="headerlink" href="#bevel" title="Permanent link">#</a></h5>
+<p>Rounds the selected corners.</p>
+<ol>
+<li>Select a corner point and press <code>Ctrl</code> + <code>B</code> (or the <code>Bevel</code> button).</li>
+<li>Move the mouse into the corner to make the bevel bigger. The mouse wheel changes the roundness. You can also type the radius.</li>
+<li>Click to confirm.</li>
+</ol>
+<p>To change a bevel later, select the round segment and press <code>Ctrl</code> + <code>B</code> again. Radius 0 removes the bevel.</p>
+<video style="width:100%;max-width:700px;display:block;margin:auto" controls loop muted src="./video/pm_bevel.mp4" type="video/mp4"></video>
+
+<p><img alt="Bevel" src="img/pm_bevel.jpg" />
+<em>Before and after. With Mirror on, the other corner is beveled too</em></p>
+<h5 id="offset">Offset<a class="headerlink" href="#offset" title="Permanent link">#</a></h5>
+<p>Copies the selected segments into the pattern as inner lines. Good for stitch lines and quilting.</p>
+<ol>
+<li>Select a segment (or a run of segments) and press <code>O</code> (or <code>I</code>): the offset starts at once.</li>
+<li>Move the mouse to set the distance. The mouse wheel sets the number of copies. <code>Ctrl</code> snaps, and you can type or paste a distance.</li>
+<li>Click or <code>Enter</code> to confirm.</li>
+</ol>
+<p><code>Shift+O</code> moves the selected inner line instead of copying it.</p>
+<p>If the pattern has several pieces (islands), a copy stays inside the piece its source segment belongs to. <code>Extend to Boundary</code> keeps it reaching that piece's outline; <code>Extend Through Pattern</code> instead projects the ends straight through every piece of the pattern (across holes and other pieces), for a line that should run all the way across. With <code>Closed Copies as Holes</code> the inset of a whole outline is cut out as a hole.</p>
+<video style="width:100%;max-width:700px;display:block;margin:auto" controls loop muted src="./video/pm_offset.mp4" type="video/mp4"></video>
+
+<p><img alt="Offset" src="img/pm_offset.jpg" />
+<em>Three copies of the side segment. Inner lines are drawn dotted</em></p>
+<h5 id="extrude">Extrude<a class="headerlink" href="#extrude" title="Permanent link">#</a></h5>
+<p>Works like extruding the edges of a mesh. Select neighbouring segments of the outline (or of a hole) and press <code>E</code>: they move out, and two new sides join them to the outline.</p>
+<ul>
+<li><code>N</code> - switch between <strong>along the normals</strong> (a parallel edge) and <strong>one direction</strong> (the direction across the active segment).</li>
+<li><code>X</code> / <code>Y</code> - one direction, along that axis.</li>
+<li><code>P</code> - <strong>Separate Piece</strong>: the outline stays as it is, the new strip is its own piece, sewn to the outline.</li>
+<li><code>Ctrl</code> snaps. Click to confirm.</li>
+</ul>
+<p>The moved segments keep their sewings. With <code>Mirror</code> on, the other side is extruded too.</p>
+<p><img alt="Extrude" src="img/pm_extrude.jpg" />
+<em>Before and after: the lower side segment is extruded, with Mirror on</em></p>
+<p><code>Alt</code> + <code>S</code> (Shrink / Fatten) moves the selected segments along their normals without adding points. With a whole curve selected, the piece grows or shrinks.</p>
+<h5 id="dart">Dart<a class="headerlink" href="#dart" title="Permanent link">#</a></h5>
+<p>A dart is a narrow cut that is sewn closed. It gives the flat cloth a 3D shape.</p>
+<ol>
+<li>Move the mouse over a segment (or a point) and press <code>D</code>.</li>
+<li>Click the place of the dart, move the mouse to place the tip. The mouse wheel changes the width.</li>
+<li>Click to confirm. The two sides of the dart are sewn together automatically.</li>
+</ol>
+<video style="width:100%;max-width:700px;display:block;margin:auto" controls loop muted src="./video/pm_dart.mp4" type="video/mp4"></video>
+
+<p><img alt="Dart" src="img/pm_dart.jpg" />
+<em>A dart on the bottom edge, mirrored to the other side</em></p>
+<h5 id="duplicate-delete">Duplicate, Delete<a class="headerlink" href="#duplicate-delete" title="Permanent link">#</a></h5>
+<ul>
+<li><strong>Duplicate</strong> (<code>Shift</code> + <code>D</code>) - copies the selection and lets you move the copy.</li>
+<li><strong>Delete</strong> (<code>X</code>) - with points selected: deletes them and keeps the shape of the curve. With segments selected: one segment is made straight, a run of neighbouring segments becomes one segment, and a curve with all its segments selected is removed. A segment of an inner line that is already straight is removed.</li>
+</ul>
+<h5 id="handle-type">Handle Type<a class="headerlink" href="#handle-type" title="Permanent link">#</a></h5>
+<p>Auto, Vector, Align or Free for the selected points (<code>Ctrl</code> + <code>V</code>).</p>
+<h5 id="notches">Notches<a class="headerlink" href="#notches" title="Permanent link">#</a></h5>
+<p>A notch marks a point on an edge that must meet a point on the other edge when they are sewn. Use it when the two edges have different lengths, to control where the extra cloth goes.</p>
+<ol>
+<li>Move the mouse over a point and press <code>Shift</code> + <code>N</code>. A yellow mark appears.</li>
+<li>Do the same on the other edge.</li>
+<li>Both edges need the <strong>same number</strong> of notches. <code>Generate Mesh</code> then sews notch to notch.</li>
+</ol>
+<p><img alt="Notches" src="img/pm_notch.jpg" />
+<em>Left: with notches, the sewing lines meet at the two marks. Right: without notches, the extra length is spread over the whole edge</em></p>
+<blockquote>
+<p><strong>Note</strong> - A notch works only on a point <strong>inside</strong> a sewing. The sewing must cover the segments on both sides of the notch (select both segments, then sew with <code>Shift</code> + <code>F</code>).</p>
+</blockquote>
+<h5 id="sew-segments">Sew Segments<a class="headerlink" href="#sew-segments" title="Permanent link">#</a></h5>
+<p>Select two segments and press <code>Shift</code> + <code>F</code> (or the <code>Sew Segments</code> button). They are sewn together and the sewing lines are shown. Press it again on the same two segments to remove the sewing. With <code>Mirror</code> on, the same sewing is made on the other side of the garment.</p>
+<p><img alt="Sew segments" src="img/pm_sew.jpg" />
+<em>Left: two selected segments. Right: after <code>Shift</code> + <code>F</code> the sewing is shown with its own color and stitch lines</em></p>
+<p>For more control (direction, sewing only a part of a segment) use <code>Edit Sewings</code> in the main panel.</p>
+<h5 id="measure">Measure<a class="headerlink" href="#measure" title="Permanent link">#</a></h5>
+<p>Shows the distance between two selected points, or the length of a selected segment (<code>M</code>). See <a href="measurements.html">Measurements</a>.</p>
+<h4 id="cut-and-join">Cut and Join<a class="headerlink" href="#cut-and-join" title="Permanent link">#</a></h4>
+<h5 id="knife">Knife<a class="headerlink" href="#knife" title="Permanent link">#</a></h5>
+<p>Cuts the pattern in two pieces. Press <code>K</code>, click the points of the cut, then press <code>Enter</code>. The two new edges are sewn together, and other sewings are kept. Drag while you click to make a curved cut. <code>X</code> / <code>Y</code> lock the cut to an axis. With <code>Mirror</code> on, the mirror image of the cut is made too.</p>
+<video style="width:100%;max-width:1100px;display:block;margin:auto" controls loop muted src="./video/pm_knife.mp4" type="video/mp4"></video>
+<p><em>After the cut the lower piece is moved down to show both pieces</em></p>
+<h5 id="rip">Rip<a class="headerlink" href="#rip" title="Permanent link">#</a></h5>
+<p>Select one point and press <code>Alt</code> + <code>V</code>.</p>
+<ul>
+<li>A point of an inner curve: the curve is split there, and the new end moves with the mouse.</li>
+<li>A point of the outline or a hole: move the mouse into the pattern and click. A slit is cut from the point to the click, and its two sides are sewn together.</li>
+</ul>
+<h5 id="slice-by-curve">Slice by Curve<a class="headerlink" href="#slice-by-curve" title="Permanent link">#</a></h5>
+<p><code>Shift</code> + <code>K</code> cuts the pattern along the selected inner line, and every other inner line it crosses. The two new edges are sewn together automatically. The line may run from the outline to the outline, from a hole to the outline, or end inside the pattern (that makes a slit; with both ends inside, a thin hole). With <code>Match to Boundary</code> (default, in the redo panel) the ends are first extended to the outline or the hole they point at; switch it off to cut exactly along the line, or use <code>Intersect Curve</code> for control over the extension. With <code>Mirror</code> on, the mirror image of the line cuts too.</p>
+<video style="width:100%;max-width:700px;display:block;margin:auto" controls loop muted src="./video/pm_slice_join.mp4" type="video/mp4"></video>
+
+<p><img alt="Slice by inner line" src="img/pm_slice.jpg" />
+<em>Before and after, with <a href="pattern_modeling.html#mirror-auto-merge-attach">Mirror</a> on: the line on the left and its mirror image cut the pattern in three pieces. The pieces were moved apart to show the cuts</em></p>
+<h5 id="bridge-pieces-fill-a-notch">Bridge Pieces, Fill a notch<a class="headerlink" href="#bridge-pieces-fill-a-notch" title="Permanent link">#</a></h5>
+<p><code>F</code> is the opposite of the slice. Select two pieces that are sewn together (Island mode, key <code>3</code>) and press <code>F</code>: they become one piece again.</p>
+<p><code>F</code> also fills a notch: select the segments of a notch or slit in the outline (one run of two or more neighbouring segments) and press <code>F</code>. The points inside the run are removed and the two end points are joined by one straight segment. It works only when this adds area to the pattern: segments that stick out are not removed. With <code>Mirror</code> on, the same notch on the other side is filled too.</p>
+<h5 id="slash-and-spread">Slash and Spread<a class="headerlink" href="#slash-and-spread" title="Permanent link">#</a></h5>
+<p>Adds width (flare) to one side of a pattern. The pattern is cut along a line and opened like a fan.</p>
+<ol>
+<li>Draw an inner line from the edge that should open to the edge that should stay closed.</li>
+<li>Select the line. Put the mouse on the side of the line that should turn, near the end that should open. Press <code>Alt</code> + <code>K</code>.</li>
+<li>Move the mouse to open the cut. Two dashed lines show the cut before and after. <code>F</code> turns the other side, <code>H</code> moves the fixed point to the other end of the line, <code>R</code> switches the round new edge on or off, <code>Ctrl</code> snaps to 5 degrees.</li>
+<li>Click to confirm.</li>
+</ol>
+<p>The new edge that closes the gap is round by default (an arc around the fixed point). Switch <code>Round New Edge</code> off for a straight edge.</p>
+<video style="width:100%;max-width:1100px;display:block;margin:auto" controls loop muted src="./video/pm_slash.mp4" type="video/mp4"></video>
+
+<p><img alt="Slash and Spread" src="img/pm_slash.jpg" />
+<em>Before and after: the bottom edge is now longer, the shoulder is the same</em></p>
+<h5 id="separate-join-objects">Separate, Join Objects<a class="headerlink" href="#separate-join-objects" title="Permanent link">#</a></h5>
+<p><strong>Separate</strong> (<code>P</code>) moves the selected points or pieces into a new pattern object. <strong>Join Objects</strong> joins the selected pattern objects into one.</p>
+<video style="width:100%;max-width:920px;display:block;margin:auto" controls loop muted src="./video/pm_separate_join.mp4" type="video/mp4"></video>
+<p><em>The pattern is sliced, the lower piece is separated (<code>P</code>), moved, and joined again</em></p>
+<h4 id="inner-lines-and-pins">Inner Lines and Pins<a class="headerlink" href="#inner-lines-and-pins" title="Permanent link">#</a></h4>
+<p>An inner line is a line inside a pattern. It is not cut out; the cloth gets an edge along it, which you can sew to something or give its own cloth preset.</p>
+<ul>
+<li><strong>Draw Line</strong> - click points on the pattern to draw an inner line, <code>Enter</code> or <code>RMB</code> to finish. Click and drag to pull the handles of the new point (a curved line, like the knife). Hold <code>Ctrl</code> to snap to points and edges; <code>X</code> / <code>Y</code> / <code>N</code> or holding <code>MMB</code> lock the direction; type a number for the length of the segment; <code>Backspace</code> removes the last point. A first point outside the pattern is moved onto the outline, and with <code>Attach</code> on the parts of the line outside the pattern are cut off.</li>
+<li><strong>Project Pocket</strong> is in the Garments panel, below <code>Edit Sewings</code>: see <a href="garment_panel.html#project-pocket">Project Pocket</a>.</li>
+<li><strong>Match to Boundary</strong> - extends or cuts the selected inner lines so they end exactly on the outline.</li>
+<li><strong>Trim / Extend to Curve</strong> - the same, but against another curve that you click.</li>
+<li><strong>Toggle Inner</strong> - changes a curve between inner line and outline / hole.</li>
+<li><strong>Remove Duplicate Curves</strong> - removes inner lines that lie on top of each other.</li>
+<li><strong>Pin Selected Points</strong> - makes pin points, see below.</li>
+</ul>
+<h5 id="pins">Pins<a class="headerlink" href="#pins" title="Permanent link">#</a></h5>
+<p>A pin connects one point of a pattern to one point of another pattern. <code>Generate Mesh</code> sews the two points together.</p>
+<ol>
+<li>Press <code>Shift</code> + <code>P</code> (or <code>Edit Pins</code> in the main panel).</li>
+<li>Click a place inside a pattern, then the place it is pinned to, in the same or another pattern. The pin is shown as two pink rings and a dotted line.</li>
+<li>Click again for more pins. <code>Del</code> removes the pin under the mouse, <code>Enter</code> finishes. With <code>Mirror</code> on, the same pin is made on the other side.</li>
+</ol>
+<p>Pin points are normal points: select, move, duplicate and delete them like any other point. You can also select one or two points of a curve and press <code>Shift</code> + <code>P</code> to make them pin points.</p>
+<p><img alt="Pins" src="img/pm_pins.jpg" />
+<em>Left: one pin, two points in two patterns. Right: in the simulation the two points are pulled together</em></p>
+              
+            </div>
+          </div><footer>
+    <div class="rst-footer-buttons" role="navigation" aria-label="Footer Navigation">
+        <a href="pattern_modeling.html" class="btn btn-neutral float-left" title="Pattern Modeling"><span class="icon icon-circle-arrow-left"></span> Previous</a>
+        <a href="pattern_placement.html" class="btn btn-neutral float-right" title="Pattern Placement">Next <span class="icon icon-circle-arrow-right"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <!-- Copyright etc -->
+  </div>
+
+  Built with <a href="https://www.mkdocs.org/">MkDocs</a> using a <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a> provided by <a href="https://readthedocs.org">Read the Docs</a>.
+</footer>
+          
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+
+  <div class="rst-versions" role="note" aria-label="Versions">
+  <span class="rst-current-version" data-toggle="rst-current-version">
+    
+    
+      <span><a href="pattern_modeling.html" style="color: #fcfcfc">&laquo; Previous</a></span>
+    
+    
+      <span><a href="pattern_placement.html" style="color: #fcfcfc">Next &raquo;</a></span>
+    
+  </span>
+</div>
+    <script src="js/jquery-3.6.0.min.js"></script>
+    <script>var base_url = ".";</script>
+    <script src="js/theme_extra.js"></script>
+    <script src="js/theme.js"></script>
+      <script src="search/main.js"></script>
+    <script>
+        jQuery(function () {
+            SphinxRtdTheme.Navigation.enable(true);
+        });
+    </script>
+
+</body>
+</html>

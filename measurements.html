@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <link rel="shortcut icon" href="img/favicon.ico" />
+    <title>Measurements - Garment Tool Documentation</title>
+    <link rel="stylesheet" href="css/theme.css" />
+    <link rel="stylesheet" href="css/theme_extra.css" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" />
+        <link href="extra.css" rel="stylesheet" />
+    
+      <script>
+        // Current page data
+        var mkdocs_page_name = "Measurements";
+        var mkdocs_page_input_path = "measurements.md";
+        var mkdocs_page_url = null;
+      </script>
+    
+    <!--[if lt IE 9]>
+      <script src="js/html5shiv.min.js"></script>
+    <![endif]-->
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+      <script>hljs.highlightAll();</script> 
+</head>
+
+<body class="wy-body-for-nav" role="document">
+
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side stickynav">
+    <div class="wy-side-scroll">
+      <div class="wy-side-nav-search">
+          <a href="index.html" class="icon icon-home"> Garment Tool Documentation
+        </a><div role="search">
+  <form id ="rtd-search-form" class="wy-form" action="./search.html" method="get">
+      <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" title="Type search term here" />
+  </form>
+</div>
+      </div>
+
+      <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="index.html">Home</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="quick_guide.html">Quick Start</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="garment_panel.html">Main Panel</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="pattern_modeling.html">Pattern Modeling</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="pattern_tools.html">Pattern Tools</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="pattern_placement.html">Pattern Placement</a>
+                </li>
+              </ul>
+              <ul class="current">
+                <li class="toctree-l1 current"><a class="reference internal current" href="#">Measurements</a>
+    <ul class="current">
+    <li class="toctree-l2"><a class="reference internal" href="#body-measurements">Body Measurements</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#measuring-a-pattern">Measuring a pattern</a>
+    </li>
+    </ul>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="material_physics.html">Cloth Material Physics</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="solvers.html">Cloth Solvers</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="garments_library.html">Library</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="finalize_stitches.html">Surface Finish</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="bind_project.html">Bind Project Tool</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="faq.html">FAQ</a>
+                </li>
+              </ul>
+      </div>
+    </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap">
+      <nav class="wy-nav-top" role="navigation" aria-label="Mobile navigation menu">
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="index.html">Garment Tool Documentation</a>
+        
+      </nav>
+      <div class="wy-nav-content">
+        <div class="rst-content"><div role="navigation" aria-label="breadcrumbs navigation">
+  <ul class="wy-breadcrumbs">
+    <li><a href="index.html" class="icon icon-home" aria-label="Docs"></a></li>
+      <li class="breadcrumb-item active">Measurements</li>
+    <li class="wy-breadcrumbs-aside">
+    </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+            <div class="section" itemprop="articleBody">
+              
+                <h3 id="measurements">Measurements<a class="headerlink" href="#measurements" title="Permanent link">#</a></h3>
+<p>Garment Tool can measure the body and the patterns, so a pattern can be drawn with the right size.</p>
+<h4 id="body-measurements">Body Measurements<a class="headerlink" href="#body-measurements" title="Permanent link">#</a></h4>
+<p>The <code>Body Measurements</code> panel is the last panel of the <code>Garment</code> tab (sidebar <code>N</code>). It measures a body mesh like a tape measure.</p>
+<p><img alt="Body Measurements" src="img/measure_body.jpg" />
+<em>Four circumferences and one length. The panel lists them</em></p>
+<ol>
+<li>Choose the body object in the <code>Body</code> field (empty = the active object).</li>
+<li>Press <code>Circumference</code> or <code>Length</code>.</li>
+<li><strong>Circumference</strong> - move the mouse over the body: a ring shows the cut. Click to keep it.</li>
+<li><strong>Length</strong> - click the start point, then the end point. The line follows the surface.</li>
+<li><code>Enter</code> ends the tool.</li>
+</ol>
+<table>
+<thead>
+<tr>
+<th>Key</th>
+<th>Action</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>C</code> / <code>L</code></td>
+<td>Switch to circumference / length.</td>
+</tr>
+<tr>
+<td><code>X</code> / <code>Y</code> / <code>Z</code></td>
+<td>Cut along a world axis (for example <code>Z</code> for a level waist). <code>A</code> goes back to automatic.</td>
+</tr>
+<tr>
+<td><code>G</code> / <code>R</code></td>
+<td>Over a kept ring: move it / turn it.</td>
+</tr>
+<tr>
+<td><code>Del</code></td>
+<td>Over a kept measurement: remove it.</td>
+</tr>
+</tbody>
+</table>
+<p>Each row of the list has the name, the length, a copy button and a remove button. The copied length can be pasted into the length field of a segment (<code>L</code> in the Pattern Modeling tool).</p>
+<ul>
+<li><strong>Show Measurements Overlay</strong> - draw the kept measurements in the viewport.</li>
+<li><strong>Draw Labels</strong> - show the name next to the length.</li>
+<li><strong>Centered</strong> - put the text in the middle of the ring.</li>
+</ul>
+<video style="width:100%;max-width:1205px;display:block;margin:auto" controls loop muted src="./video/measure_body.mp4" type="video/mp4"></video>
+<p><em>Four circumferences, then <code>L</code> and two clicks for the length of the upper arm</em></p>
+<blockquote>
+<p><strong>Note</strong> - A kept measurement is a snapshot. It does not follow the body when you move or pose it.</p>
+</blockquote>
+<h4 id="measuring-a-pattern">Measuring a pattern<a class="headerlink" href="#measuring-a-pattern" title="Permanent link">#</a></h4>
+<p>These keys work in the <a href="pattern_modeling.html">Pattern Modeling</a> tool.</p>
+<ul>
+<li><strong>Measure</strong> (<code>M</code>) - a popup with lengths, each with a copy button:<ul>
+<li>two selected points: the distance between them</li>
+<li>one selected segment: its length, and if it is sewn, the length of the sewn partner and the difference</li>
+<li>several connected segments: their total length</li>
+</ul>
+</li>
+<li><strong>Measure line</strong> (<code>Shift</code> + <code>M</code>) - a helper line that shows its length. With two selected points the line goes between them. With nothing selected, click the first point and then the second (or press, drag and release). It is the same tool as <a href="pattern_tools.html">Draw Line</a>: hold <code>Ctrl</code> to snap to points and edges, <code>X</code> / <code>Y</code> / <code>N</code> or holding <code>MMB</code> lock the direction, and a typed number sets the length. With <code>Attach</code> on, the part outside the pattern is cut off. The <code>Measures</code> button turns on by itself. A measure line is not part of the cloth.</li>
+<li><strong>Measure a run of segments</strong> (<code>Shift</code> + <code>M</code> with selected segments) - the total length is shown next to the segments. <code>Shift</code> + <code>M</code> again removes it.</li>
+<li><strong>Segment length</strong> (<code>L</code> over a segment) - type a new length, or use <code>Match Sewn Partner</code>. <code>Moved End</code> chooses which end point moves: the start, the end, or both (each takes half of the change).</li>
+</ul>
+<p>The <code>Measures</code> button in the tool header hides and shows the measure lines.</p>
+<video style="width:100%;max-width:700px;display:block;margin:auto" controls loop muted src="./video/measure_pattern.mp4" type="video/mp4"></video>
+<p><em>A measure line across the chest, the length of the shoulder, the length of the neckline (two segments), then the <code>M</code> popup</em></p>
+<p>The sewings overlay also shows the length of every selected segment, and next to its sewn partner the length of that partner.</p>
+              
+            </div>
+          </div><footer>
+    <div class="rst-footer-buttons" role="navigation" aria-label="Footer Navigation">
+        <a href="pattern_placement.html" class="btn btn-neutral float-left" title="Pattern Placement"><span class="icon icon-circle-arrow-left"></span> Previous</a>
+        <a href="material_physics.html" class="btn btn-neutral float-right" title="Cloth Material Physics">Next <span class="icon icon-circle-arrow-right"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <!-- Copyright etc -->
+  </div>
+
+  Built with <a href="https://www.mkdocs.org/">MkDocs</a> using a <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a> provided by <a href="https://readthedocs.org">Read the Docs</a>.
+</footer>
+          
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+
+  <div class="rst-versions" role="note" aria-label="Versions">
+  <span class="rst-current-version" data-toggle="rst-current-version">
+    
+    
+      <span><a href="pattern_placement.html" style="color: #fcfcfc">&laquo; Previous</a></span>
+    
+    
+      <span><a href="material_physics.html" style="color: #fcfcfc">Next &raquo;</a></span>
+    
+  </span>
+</div>
+    <script src="js/jquery-3.6.0.min.js"></script>
+    <script>var base_url = ".";</script>
+    <script src="js/theme_extra.js"></script>
+    <script src="js/theme.js"></script>
+      <script src="search/main.js"></script>
+    <script>
+        jQuery(function () {
+            SphinxRtdTheme.Navigation.enable(true);
+        });
+    </script>
+
+</body>
+</html>
