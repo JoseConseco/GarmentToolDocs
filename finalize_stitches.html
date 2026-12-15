@@ -186,7 +186,7 @@
 </ul>
 <p>On a mesh without any of these, <code>Add Surface Finish</code> at the top adds the usual set in one click: thickness, stitches, subdivision with its shape preserver, stitch indents and curvature. Each block also has its own <code>Add</code> button. <code>Apply Modifiers</code> at the bottom makes a plain mesh copy of the garment. If you moved the modifiers by hand, a <code>Reorder Modifiers</code> button appears at the top. The menu in the panel header updates the node groups of an older file.</p>
 <p><img alt="Surface Finish panel" src="img/sf_panel.jpg" /></p>
-<video style="width:100%" controls src="../video/stitches_thickness.mp4" type="video/mp4">Material Presets</video>
+<video style="width:100%" controls src="./video/stitches_thickness.mp4" type="video/mp4">Material Presets</video>
 
 <h4 id="solidify-modifier">Solidify Modifier<a class="headerlink" href="#solidify-modifier" title="Permanent link">#</a></h4>
 <p>Similar to Blender built-in solidify but with some additional features:</p>
@@ -201,7 +201,7 @@
 </ul>
 </li>
 </ul>
-<video style="width:100%" controls src="../video/thickness_mod.mp4" type="video/mp4">Material Presets</video>
+<video style="width:100%" controls src="./video/thickness_mod.mp4" type="video/mp4">Material Presets</video>
 <p><em>Narrated video explanation of Solidify Modifier</em></p>
 <blockquote>
 <p><strong>Note</strong>: The Corner Vert creasing requires mesh to contain valid UV map (UVs cannot overlap). Garment tools automatically generate UVs for sewing patterns. But for custom meshes, you may need to unwrap the mesh manually.</p>
@@ -289,14 +289,14 @@
 </ul>
 <h5 id="spawn-place">Spawn Place<a class="headerlink" href="#spawn-place" title="Permanent link">#</a></h5>
 <h6 id="on-border">On Border<a class="headerlink" href="#on-border" title="Permanent link">#</a></h6>
-<video style="width:100%" controls src="../video/spawn_on_border.mp4" type="video/mp4">Spawn on Border</video>
+<video style="width:100%" controls src="./video/spawn_on_border.mp4" type="video/mp4">Spawn on Border</video>
 <p><em>Stitches spawned on border of each mesh island. You can add offset from border, and trim generated stitch guides</em></p>
 <h6 id="split-points">Split Points<a class="headerlink" href="#split-points" title="Permanent link">#</a></h6>
 <p>A run of stitches follows the border of a piece and breaks at the corners that are sharper than <code>Split Corner Angle</code>. To cut a run in another place, or to keep it going round a corner, press the <code>...</code> button beside <code>Split Corner Angle</code>. The editor colors every run of stitches, and shows the corner points close to the mouse. Press <code>Tab</code> or <code>LMB</code> on a corner point to cut the run there (a tick marks it), and again to join the runs. Select segments first (<code>RMB</code>, <code>Alt</code> + <code>RMB</code>, <code>B</code>, <code>C</code>) to mark all their corner points at once, and <code>R</code> removes all marks.</p>
 <p><img alt="Split points: before and after" src="img/split_points.jpg" />
 <em>Left: the tape is one run and bends round the two bottom corners. Right: both corner points are marked (yellow ticks), so the run is cut there and each side gets its own straight piece</em></p>
 <h6 id="on-edge-attribute">On Edge Attribute<a class="headerlink" href="#on-edge-attribute" title="Permanent link">#</a></h6>
-<video style="width:100%" controls src="../video/spawn_on_edge.mp4" type="video/mp4">Spawn On Edges</video>
+<video style="width:100%" controls src="./video/spawn_on_edge.mp4" type="video/mp4">Spawn On Edges</video>
 <p><em>Stitches spawned on edges require you to assign edge attribute to the edges you want to spawn stitches on. You can trim generated stitch guides endings</em></p>
 <h6 id="on-inner-sewings">On Inner Sewings<a class="headerlink" href="#on-inner-sewings" title="Permanent link">#</a></h6>
 <p>Set <code>Spawn Place</code> to <code>On Inner Sewings</code> to grow the stitches on the inner curves of the patterns, with nothing to select in edit mode. Press the <code>...</code> button beside <code>Type</code>, then click an inner curve on the garment mesh to switch its stitches on (green) or off (red); <code>Shift</code> + click does every inner curve of that pattern.</p>
@@ -304,42 +304,42 @@
 <p><strong>Note</strong> - What you set with the stitch editors (stitches on / off, border offset, trim, weld, thickness, inner curves) is kept on the patterns, so it comes back after <code>Generate Mesh</code>.</p>
 </blockquote>
 <h6 id="on-curve">On Curve<a class="headerlink" href="#on-curve" title="Permanent link">#</a></h6>
-<video style="width:100%" controls src="../video/spawn_on_curve.mp4" type="video/mp4">Spawn On Curve</video>
+<video style="width:100%" controls src="./video/spawn_on_curve.mp4" type="video/mp4">Spawn On Curve</video>
 <p><em>Guide curves has to have same transformation (location, rotation, scale) as the mesh where stitches will be spawn on</em></p>
 <h5 id="stitches-types">Stitches Types<a class="headerlink" href="#stitches-types" title="Permanent link">#</a></h5>
 <h6 id="single-stitch">Single Stitch<a class="headerlink" href="#single-stitch" title="Permanent link">#</a></h6>
-<video style="width:100%" controls src="../video/single_stitch.mp4" type="video/mp4">Single Stitch</video>
+<video style="width:100%" controls src="./video/single_stitch.mp4" type="video/mp4">Single Stitch</video>
 <p><em>Most basic, but also most used stitch type. Basic control over length, radius, and spacing</em></p>
 <h6 id="double-stitch">Double Stitch<a class="headerlink" href="#double-stitch" title="Permanent link">#</a></h6>
-<video style="width:100%" controls src="../video/double_stitch.mp4" type="video/mp4">Single Stitch</video>
+<video style="width:100%" controls src="./video/double_stitch.mp4" type="video/mp4">Single Stitch</video>
 <p><em>Less used but has cool feature of 'Round Endings' (can be enabled globally or per each stitch segment)</em></p>
 <h6 id="double-cross">Double Cross<a class="headerlink" href="#double-cross" title="Permanent link">#</a></h6>
-<video style="width:100%" controls src="../video/cross_stitch.mp4" type="video/mp4">Single Stitch</video>
+<video style="width:100%" controls src="./video/cross_stitch.mp4" type="video/mp4">Single Stitch</video>
 <p><em>You have basic control over radius and size</em></p>
 <h6 id="custom-object">Custom Object<a class="headerlink" href="#custom-object" title="Permanent link">#</a></h6>
-<video style="width:100%" controls src="../video/custom_object.mp4" type="video/mp4">Single Stitch</video>
+<video style="width:100%" controls src="./video/custom_object.mp4" type="video/mp4">Single Stitch</video>
 <p><em>You can instance any object on guide stitch curves. Basic radius/size control</em></p>
 <h6 id="array-deform">Array Deform<a class="headerlink" href="#array-deform" title="Permanent link">#</a></h6>
-<video style="width:100%" controls src="../video/array_deform_stitch.mp4" type="video/mp4">Single Stitch</video>
+<video style="width:100%" controls src="./video/array_deform_stitch.mp4" type="video/mp4">Single Stitch</video>
 <p><em>Useful for zippers or ornaments (one zipper preset comes with the addon)</em></p>
 <h5 id="combining-multiple-stitches">Combining Multiple Stitches<a class="headerlink" href="#combining-multiple-stitches" title="Permanent link">#</a></h5>
-<video style="width:100%" controls src="../video/multiple_stitches_example.mp4" type="video/mp4">Single Stitch</video>
+<video style="width:100%" controls src="./video/multiple_stitches_example.mp4" type="video/mp4">Single Stitch</video>
 <p><em>For best effect you would usually want to add at least few different stitches modifiers - go add detail to your garments and make them look interesting</em></p>
 <h4 id="stitches-indent-modifier">Stitches Indent Modifier<a class="headerlink" href="#stitches-indent-modifier" title="Permanent link">#</a></h4>
-<video style="width:100%" controls src="../video/stitches_indent_mod.mp4" type="video/mp4">Single Stitch</video>
+<video style="width:100%" controls src="./video/stitches_indent_mod.mp4" type="video/mp4">Single Stitch</video>
 <p><em>This will press cloth surface downwards, under stitches to make it look like it's being pressed into the garment</em></p>
 <blockquote>
 <p><strong>Note</strong>: Indent Modifier uses curves generated by Stitches Generators, to calculate places where to indent the mesh. It has option to remove these curves as they may not be needed anymore after Indent step*</p>
 </blockquote>
 <h4 id="subdivision-shape-preserver">Subdivision Shape Preserver<a class="headerlink" href="#subdivision-shape-preserver" title="Permanent link">#</a></h4>
-<video style="width:100%" controls src="../video/subdiv_shape_preserver.mp4" type="video/mp4">Single Stitch</video>
+<video style="width:100%" controls src="./video/subdiv_shape_preserver.mp4" type="video/mp4">Single Stitch</video>
 <p><em>Subdivision Shape Preserver modifier - negates the shrinking effect caused by Subdivision modifier. Can help to bring back cloth details. Should be placed before (above) Subdivision modifier</em></p>
 <h4 id="curvature-modifier">Curvature Modifier<a class="headerlink" href="#curvature-modifier" title="Permanent link">#</a></h4>
-<video style="width:100%" controls src="../video/curvature_mod.mp4" type="video/mp4">Single Stitch</video>
+<video style="width:100%" controls src="./video/curvature_mod.mp4" type="video/mp4">Single Stitch</video>
 <p><em>This will generate mesh attribute 'GT_CURVATURE' which is used in GTool cloth materials. For smoother result (and faster calculations) place it above Subdivision modifier</em></p>
 <h4 id="apply-modifiers">Apply Modifiers<a class="headerlink" href="#apply-modifiers" title="Permanent link">#</a></h4>
 <p><code>Apply Modifiers</code> makes a copy of the garment with every modifier applied and the stitches as real meshes. The copy goes into a new collection named <code>&lt;garment&gt;_Applied</code>. The garment itself is kept and hidden, so you can show it again, change it and apply again: the earlier copy is replaced. <code>Join Output Geometry</code> (in the panel of the last operation) gives one joined object instead of one object per stitch.</p>
-<video style="width:100%" controls src="../video/apply_stitches.mp4" type="video/mp4">Single Stitch</video>
+<video style="width:100%" controls src="./video/apply_stitches.mp4" type="video/mp4">Single Stitch</video>
 <p><em>Blender built-in Convert To &gt; Mesh won't correctly preserve sitches. Garment Tool 'Apply Modifiers' (called Apply Stitches in this older video) is workaround for this issue</em></p>
               
             </div>
