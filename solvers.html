@@ -230,7 +230,8 @@
 </tr>
 </tbody>
 </table>
-<p>With the Geometry Nodes cloth and Style3D the pulled point stays outside of the body. The first <code>Pull Cloth</code> with the Blender cloth adds three helper modifiers in front of the cloth and restarts the simulation once; the simulation plays while you pull.</p>
+<p>With the Geometry Nodes cloth and Style3D the pulled point stays outside of the body. The first <code>Pull Cloth</code> with the Blender cloth adds three helper modifiers in front of the cloth and restarts the simulation once; the simulation plays while you pull. <code>Run Simulation</code> starts <code>Pull Cloth</code> by itself.</p>
+<p>The place you grabbed last is marked with an X on its 2D pattern while the Pattern Modeling tool is active, to find a fold or a place for a dart on the pattern. <code>Pull Mark</code> in the Overlay Settings hides it.</p>
 <video style="width:100%;max-width:700px;display:block;margin:auto" controls loop muted src="./video/qs_style3d.mp4" type="video/mp4"></video>
 <p><em>Pulling the cloth in a Style3D live simulation (4 times faster than real time)</em></p>
 <h4 id="collision-with-the-body">Collision with the body<a class="headerlink" href="#collision-with-the-body" title="Permanent link">#</a></h4>
@@ -357,10 +358,17 @@
 <p>With the Blender cloth there is no live mode: press <code>Push Layers Out</code> (first button of the <code>Pattern Layers</code> panel), while the simulation plays or is paused. The add-on saves the paused pose to the shape key <code>Stored Sim</code>, pushes the higher layers out of the cloth under them, and sets the simulation up to run from there (the timeline goes to the first frame). Press play to run it. Turn on <strong>Self Collisions</strong> in the cloth settings (Physics &gt; Cloth &gt; Collisions), or the strap can sink back through the shirt. The Geometry Nodes cloth has no collision between cloth pieces, so it has no layers.</p>
 <p>Press <code>P</code> early. A piece that has been threaded through the other cloth for a long time may not come out; then fix it by hand, see the <a href="faq.html#cloth-pieces-go-through-each-other-style3d">FAQ</a>.</p>
 <h5 id="pins">Pins<a class="headerlink" href="#pins" title="Permanent link">#</a></h5>
-<p><code>Add Pins</code> (main panel, shown when the garment has a mesh) pins the simulated cloth, also while a live simulation runs.</p>
+<p><code>Add Pins on the Cloth</code> (main panel, under <code>Bake</code>, shown when the garment has a mesh) pins the simulated cloth. It works with all three solvers.</p>
 <ul>
 <li>Press on the cloth, drag, release on another point of the cloth: the two points are held together.</li>
-<li>Hold <code>Shift</code> or <code>Ctrl</code> at the release: the point is held on the body under the mouse.</li>
+<li>Release over empty space: the point is held at a new empty there (move the empty, or parent it to anything).</li>
+<li>Hold <code>Shift</code> or <code>Ctrl</code> at the release: the point is held on the body under the mouse (an empty is made there and parented to the body, so it moves with it).</li>
+<li>Over a pin: <code>G</code> moves an end, <code>M</code> mutes the pin, <code>Del</code> removes it. <code>A</code> / <code>Alt</code> + <code>A</code> select all / no pins, then <code>M</code> / <code>Del</code> act on all of them. <code>Pins (n)</code> lists them.</li>
+</ul>
+<p>A pin made here is a normal pin of the patterns (see <a href="pattern_tools.html#pins">Pins</a>): you see and move it on the 2D patterns too, and it stays after <code>Generate Mesh</code>.</p>
+<ul>
+<li><strong>Style3D</strong> holds the pins at once, also while a live simulation runs, with the <code>Pin Stiffness</code>.</li>
+<li><strong>Blender cloth / Geometry Nodes cloth</strong>: make the pins while the simulation is paused (the button is hidden while it plays), then press <code>Run Simulation</code> / <code>Resume Simulation</code>. A pin is an extra edge that pulls with the sewing strength of the seams; a pin to an empty gets an extra vertex at the empty, which follows it. The pin edges carry the edge attribute <code>GT_Pin_Edge</code>, so the Surface Finish can leave them out.</li>
 </ul>
 <p>The stitch edges of the garment mesh are sewn by Style3D too, like the sewing springs of the Blender cloth.</p>
               

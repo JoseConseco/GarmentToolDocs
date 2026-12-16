@@ -105,6 +105,8 @@
     </li>
     <li class="toctree-l2"><a class="reference internal" href="#which-cloth-solver-should-i-use">Which cloth solver should I use?</a>
     </li>
+    <li class="toctree-l2"><a class="reference internal" href="#the-viewport-is-slow-with-the-surface-finish-stitches-thickness">The viewport is slow with the Surface Finish (stitches, thickness)</a>
+    </li>
     </ul>
                 </li>
               </ul>
@@ -152,14 +154,18 @@
 <h4 id="my-cloth-is-falling-on-floor-too-fast">My cloth is falling on floor too fast<a class="headerlink" href="#my-cloth-is-falling-on-floor-too-fast" title="Permanent link">#</a></h4>
 <p>Is is because gravity is pulling cloth too strong. See: <strong><a href="garment_panel.html#cold-start-setup">'Cold Start Setup'</a></strong> button</p>
 <h4 id="there-are-ugly-gaps-between-sewing-patterns">There are ugly gaps between sewing patterns<a class="headerlink" href="#there-are-ugly-gaps-between-sewing-patterns" title="Permanent link">#</a></h4>
-<p><strike>Blenders cloth 'Self collisions' may cause that. Try reducing cloth <strong>'Self Collisions'</strong> DISTANCE parameter, or disable it completely, if you do not need it.</strike>
-This should be no longer issue, fixed in blender 2.83. If you want to get rid of gaps completely add the <strong><a href="finalize_stitches.html">Surface Finish</a></strong>: its Cloth Thickness closes the seams</p>
+<p>If you want to get rid of gaps add  the <strong><a href="finalize_stitches.html">Surface Finish</a></strong>: its Cloth Thickness closes the seams</p>
 <p><img alt="Collision Settings" src="img/patterns_gap.jpg" />
 <em>There is visible gap visible here, caused by cloth </em><em>Self Collisions</em>**</p>
 <h4 id="my-old-file-shows-no-patterns-the-tools-refuse-my-curves">My old file shows no patterns / the tools refuse my curves<a class="headerlink" href="#my-old-file-shows-no-patterns-the-tools-refuse-my-curves" title="Permanent link">#</a></h4>
 <p>Old files use Bezier curves. Convert them once: see <a href="garment_panel.html#converting-old-files">Converting old files</a>.</p>
 <h4 id="which-cloth-solver-should-i-use">Which cloth solver should I use?<a class="headerlink" href="#which-cloth-solver-should-i-use" title="Permanent link">#</a></h4>
 <p>See the table on the <a href="solvers.html">Cloth Solvers</a> page. With an NVIDIA graphics card, Style3D is the fastest and looks best.</p>
+<h4 id="the-viewport-is-slow-with-the-surface-finish-stitches-thickness">The viewport is slow with the Surface Finish (stitches, thickness)<a class="headerlink" href="#the-viewport-is-slow-with-the-surface-finish-stitches-thickness" title="Permanent link">#</a></h4>
+<p>Most of the time goes to the <strong>Subdivision</strong> modifier. On a hoodie generated at resolution 90 (28k vertices) one update of the whole stack took <strong>0.55 s</strong> with Subdivision and its Shape Preserver, and <strong>0.16 s</strong> without them (Subdivision alone: 0.31 s, the mesh grows from 58k to 337k vertices). Blender subdivides on the graphics card only when Subdivision is the <strong>last</strong> modifier; in the Surface Finish Indent and Curvature come after it, so it runs on the processor.</p>
+<p>A garment generated at a high resolution is dense enough on its own: <strong>disable or remove the Subdivision modifier</strong> and the <strong>Subdivision Shape Preserver</strong> (it only makes up for the shrinking of Subdivision). Use <strong>Shade Smooth</strong> on the garment mesh, else its faces show.</p>
+<p><img alt="Subdivision on and off" src="img/faq_subdiv_split.jpg" />
+<em>Left half: with Subdivision + Shape Preserver (337k vertices, 0.55 s per update). Right half: without them, Shade Smooth (58k vertices, 0.16 s)</em></p>
               
             </div>
           </div><footer>

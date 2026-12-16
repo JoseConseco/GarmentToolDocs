@@ -71,7 +71,7 @@
     </li>
     <li class="toctree-l2"><a class="reference internal" href="#output">Output</a>
     </li>
-    <li class="toctree-l2"><a class="reference internal" href="#initialize-simulation">Initialize Simulation</a>
+    <li class="toctree-l2"><a class="reference internal" href="#reset-simulation">Reset Simulation</a>
     </li>
     <li class="toctree-l2"><a class="reference internal" href="#cold-start-setup">Cold Start Setup</a>
     </li>
@@ -234,7 +234,7 @@
 <p>The switch is in the header of the Pattern Modeling tool (<code>Overlays</code>) and in the <code>Overlay Settings</code> panel.</p>
 <h4 id="pins">Pins<a class="headerlink" href="#pins" title="Permanent link">#</a></h4>
 <p>A pin sews one point of a pattern to one point of another pattern (a button, a strap). Pins are now points of the pattern: see <a href="pattern_tools.html#pins">Pins</a>.</p>
-<p><code>Edit Pins</code> draws pins: click a place inside a pattern, then the place it is pinned to. See <a href="pattern_tools.html#pins">Pins</a>. A garment from an older version may have pins of the old kind: an <code>Old (n)</code> button next to it opens their editor, and <code>Convert Old Pins</code> turns the ones between two patterns into pin points.</p>
+<p><code>Edit Pins</code> draws pins: click a place inside a pattern, then the place it is pinned to. See <a href="pattern_tools.html#pins">Pins</a>. A garment from an older version may have pins of the old kind: <code>Convert Old Pins</code> turns them into pin points (a pin to an empty stays pinned to that empty).</p>
 <blockquote>
 <p><strong>Note</strong> - <code>Edit Pockets</code> is gone. Use <a href="#project-pocket">Project Pocket</a>: it projects a pattern onto another one as inner lines and sews them. Old files are converted.</p>
 </blockquote>
@@ -246,6 +246,7 @@
 <li>If you enabled the Bend or Lattice modifier in the <a href="#sewing-patterns">Sewing Patterns</a> list, they are attached to the output mesh at this step.</li>
 <li>The mesh is placed in the 'Generated_' + garment name collection and named after the garment.</li>
 <li><code>Resolution</code> sets the density of the mesh. <code>Triangles</code> / <code>Quads</code> sets the topology.</li>
+<li>A warning icon on the button means the mesh would get more than about 40,000 vertices: generating it takes more than about 5 seconds.</li>
 </ul>
 <p><img alt="Main Panel" src="img/tris_vs_quad.gif" /></p>
 <h4 id="update-mesh">Update Mesh<a class="headerlink" href="#update-mesh" title="Permanent link">#</a></h4>
@@ -310,7 +311,7 @@
 </blockquote>
 <h4 id="output">Output<a class="headerlink" href="#output" title="Permanent link">#</a></h4>
 <p>Points to generated mesh (added in version 2.0.5 to help with proper exporting of presets to <a href="garments_library.html">Library</a>, usually there is no need to change it)</p>
-<h4 id="initialize-simulation">Initialize Simulation<a class="headerlink" href="#initialize-simulation" title="Permanent link">#</a></h4>
+<h4 id="reset-simulation">Reset Simulation<a class="headerlink" href="#reset-simulation" title="Permanent link">#</a></h4>
 <p>Puts the garment back to its fresh state, as it was after <code>Generate Mesh</code>: the timeline goes to the first frame, <code>Bend Deform GT</code> and the modifier of the chosen solver are switched on again, and what <code>Resume Simulation</code> added is removed. Your shape keys (<code>Save to shape key</code>) are kept, their values go to 0. Then play the timeline, or start <code>Live Simulation</code>, for a new run.</p>
 <h4 id="cold-start-setup">Cold Start Setup<a class="headerlink" href="#cold-start-setup" title="Permanent link">#</a></h4>
 <p>A cloth that starts with full gravity and full sewing force is pulled to the floor or snapped together before it can wrap around the body. So the simulation starts gently (a <em>cold start</em>): gravity, the sewing, the pressure and the shrink grow to 100% over the first frames.</p>
@@ -389,16 +390,16 @@
 </tr>
 </tbody>
 </table>
-<p>Style3D reads the table every time you bake or start a live simulation, so it does not need the <code>Cold Start Setup</code> button.</p>
+<p>Style3D reads the table every time you bake or start a live simulation, so it does not need the <code>Cold Start Setup</code> button. Changing the <code>Solver</code> runs <code>Cold Start Setup</code> by itself and puts the timeline back on the first frame.</p>
 <h4 id="bake">Bake<a class="headerlink" href="#bake" title="Permanent link">#</a></h4>
 <p>Bakes the cloth simulation of the active solver to a cache.</p>
 <h4 id="save-to-shape-keys">Save to Shape keys<a class="headerlink" href="#save-to-shape-keys" title="Permanent link">#</a></h4>
 <p>Save the current state of the simulation to a shape key. A small window asks for its name (<code>Stored Sim</code> by default); a key with the same name is replaced, and the window says so. At same time the cloth modifier will be deactivated. Useful when you want to simulate other part of garment, without having to simulate current garment at same time.</p>
-<p>To simulate it again from the start, press <a href="#initialize-simulation">Initialize Simulation</a>.</p>
+<p>To simulate it again from the start, press <a href="#reset-simulation">Reset Simulation</a>.</p>
 <h4 id="run-simulation">Run Simulation<a class="headerlink" href="#run-simulation" title="Permanent link">#</a></h4>
 <p>For the Blender cloth and the Geometry Nodes cloth (Style3D has <code>Live Simulation</code>, see <a href="solvers.html#live-simulation">Cloth Solvers</a>). One button above <code>Bake</code>; its name follows the state of the garment mesh:</p>
 <ul>
-<li><strong>Run Simulation</strong> - plays the timeline, which runs the simulation. A paused simulation goes on from its frame.</li>
+<li><strong>Run Simulation</strong> - plays the timeline, which runs the simulation. A paused simulation goes on from its frame. While it plays, <code>LMB</code> on the cloth pulls it (<code>Pull Cloth</code> starts with it); <code>Pause</code> ends both.</li>
 <li><strong>Pause Simulation</strong> - shown while the timeline plays.</li>
 <li><strong>Resume Simulation</strong> - shown when the garment is held by a shape key (after <code>Save to shape key</code> or <code>Update Mesh</code>). See below.</li>
 </ul>
@@ -409,7 +410,7 @@
 <li>Edit the key (Edit or Sculpt mode on <code>Stored Sim</code>) and move the intersecting parts out.</li>
 <li>Press <code>Resume Simulation</code>. The cloth starts again from the edited pose and the playback starts.</li>
 </ol>
-<p>The edge lengths of the original garment (the Basis) stay the rest lengths, so the cloth does not keep the shape you edited as its relaxed state. For this the add-on adds a shape key <code>Rest</code> and an empty Geometry Nodes modifier <code>RestShape</code> in front of the cloth. Blender needs the modifier: without it, it ignores the <em>Rest Shape Key</em> setting of the cloth (<a href="https://projects.blender.org/blender/blender/issues/115321">blender issue 115321</a>). This is also why the old way of pulling the cloth with the mouse stopped working, and why the force field is used for it. <code>Initialize Simulation</code> removes both again.</p>
+<p>The edge lengths of the original garment (the Basis) stay the rest lengths, so the cloth does not keep the shape you edited as its relaxed state. For this the add-on adds a shape key <code>Rest</code> and an empty Geometry Nodes modifier <code>RestShape</code> in front of the cloth. Blender needs the modifier: without it, it ignores the <em>Rest Shape Key</em> setting of the cloth (<a href="https://projects.blender.org/blender/blender/issues/115321">blender issue 115321</a>). <code>Reset Simulation</code> removes both again.</p>
 <p>With the Geometry Nodes cloth the same button switches on <code>Rest From Basis</code> in the <code>GT Cloth</code> modifier and <em>Add Rest Position</em> on the mesh, which does the same job.</p>
 <p>Cold start (gravity, sewing, shrink) runs again from the first frame.</p>
 <h4 id="sewing-patterns">Sewing Patterns<a class="headerlink" href="#sewing-patterns" title="Permanent link">#</a></h4>

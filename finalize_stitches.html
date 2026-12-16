@@ -83,6 +83,8 @@
               <ul class="current">
                 <li class="toctree-l1 current"><a class="reference internal current" href="#">Surface Finish</a>
     <ul class="current">
+    <li class="toctree-l2"><a class="reference internal" href="#flip-normals">Flip Normals</a>
+    </li>
     <li class="toctree-l2"><a class="reference internal" href="#solidify-modifier">Solidify Modifier</a>
     </li>
     <li class="toctree-l2"><a class="reference internal" href="#decals">Decals</a>
@@ -128,6 +130,8 @@
     <li class="toctree-l4"><a class="reference internal" href="#array-deform">Array Deform</a>
     </li>
         </ul>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#instances">Instances</a>
     </li>
     <li class="toctree-l3"><a class="reference internal" href="#combining-multiple-stitches">Combining Multiple Stitches</a>
     </li>
@@ -188,6 +192,8 @@
 <p><img alt="Surface Finish panel" src="img/sf_panel.jpg" /></p>
 <video style="width:100%" controls src="./video/stitches_thickness.mp4" type="video/mp4">Material Presets</video>
 
+<h4 id="flip-normals">Flip Normals<a class="headerlink" href="#flip-normals" title="Permanent link">#</a></h4>
+<p><code>Generate Mesh</code> sometimes turns a strongly curved piece the wrong way (a hood). Its back then faces out, and the stitches of that piece are pushed to the wrong side of the border. <code>Flip Normals</code> at the top of the panel shows the face orientation (red = the back): <code>Tab</code> / <code>LMB</code> turns the pattern under the mouse (with Mirror its mirror image too), <code>R</code> turns everything back. The stitches follow at once, and the next <code>Generate Mesh</code> turns the same patterns again. Do not flip the faces in edit mode: the stitches would not follow.</p>
 <h4 id="solidify-modifier">Solidify Modifier<a class="headerlink" href="#solidify-modifier" title="Permanent link">#</a></h4>
 <p>Similar to Blender built-in solidify but with some additional features:</p>
 <ul>
@@ -322,6 +328,10 @@
 <h6 id="array-deform">Array Deform<a class="headerlink" href="#array-deform" title="Permanent link">#</a></h6>
 <video style="width:100%" controls src="./video/array_deform_stitch.mp4" type="video/mp4">Single Stitch</video>
 <p><em>Useful for zippers or ornaments (one zipper preset comes with the addon)</em></p>
+<h5 id="instances">Instances<a class="headerlink" href="#instances" title="Permanent link">#</a></h5>
+<p><code>Add Instances</code> (next to <code>Add Stitches</code>) puts copies of one object on the cloth: buttons, rivets, labels. <code>Edit Instances</code> places them on the flat patterns (<code>F</code>: on the cloth instead): <code>LMB</code> adds one or moves one, <code>G</code> / <code>R</code> / <code>S</code> with <code>X</code> / <code>Y</code> / <code>Z</code> move, turn and scale, <code>0</code> - <code>9</code> lift it off the cloth, <code>Alt</code> + <code>G</code> / <code>R</code> / <code>S</code> clear, <code>Shift</code> + <code>D</code> duplicates, <code>X</code> removes. They are stored in the space of the patterns, so they stay in place after <code>Generate Mesh</code>.</p>
+<video style="width:100%;max-width:1190px;display:block;margin:auto" controls loop muted src="./video/sf_instances.mp4" type="video/mp4"></video>
+<p><em>Add Instances, pick the object (a rivet), set its Scale, then click on the flat front pattern: with Mirror on, the other front gets the same rivet</em></p>
 <h5 id="combining-multiple-stitches">Combining Multiple Stitches<a class="headerlink" href="#combining-multiple-stitches" title="Permanent link">#</a></h5>
 <video style="width:100%" controls src="./video/multiple_stitches_example.mp4" type="video/mp4">Single Stitch</video>
 <p><em>For best effect you would usually want to add at least few different stitches modifiers - go add detail to your garments and make them look interesting</em></p>
